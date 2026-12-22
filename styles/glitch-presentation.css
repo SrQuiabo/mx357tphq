@@ -1,0 +1,107 @@
+/* CRT/VHS é exclusivo do menu: a arena continua limpa e nítida para combate. */
+.title-menu-scene.menu-home .title-crt-overlay {
+  position: absolute;
+  inset: 0;
+  /* O efeito cobre a arte, abaixo dos textos e botões do menu (camada 3). */
+  z-index: 2;
+  pointer-events: none;
+  overflow: hidden;
+  opacity: .22;
+  background:
+    repeating-linear-gradient(0deg, rgba(0, 0, 0, .09) 0 1px, transparent 1px 5px),
+    linear-gradient(90deg, rgba(255, 54, 116, .025) 0 33.33%, rgba(51, 248, 255, .018) 33.33% 66.66%, rgba(92, 85, 255, .022) 66.66% 100%);
+  background-blend-mode: normal, screen;
+}
+
+.title-menu-scene.menu-home .title-crt-overlay::before {
+  content: '';
+  position: absolute;
+  inset: -7% -3%;
+  opacity: .18;
+  background:
+    linear-gradient(180deg, transparent 0 38%, rgba(246, 230, 255, .025) 43%, transparent 48%);
+  animation: titleVhsDrift 12s ease-in-out infinite;
+}
+
+.title-menu-scene.menu-home .title-crt-overlay::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  box-shadow: inset 0 0 72px #000d, inset 0 0 5px #ff4d7c88, inset 0 0 2px #72efff88;
+  animation: titleCrtBreath 5.5s ease-in-out infinite;
+}
+
+.title-menu-scene.menu-home.crt-off .title-crt-overlay { display: none; }
+
+@keyframes titleVhsDrift {
+  0%, 100% { transform: translateY(-1%); opacity: .12; }
+  50% { transform: translateY(1%); opacity: .20; }
+}
+
+@keyframes titleCrtBreath {
+  0%, 100% { opacity: .82; }
+  46% { opacity: .58; }
+  48% { opacity: .92; }
+  50% { opacity: .64; }
+}
+
+/* Revelação Glitch: o conteúdo mantém tamanho e fluxo; somente microfaixas
+   se deslocam brevemente. Assim o efeito é forte, sem virar ruído ilegível. */
+.glitch-awakening-reveal {
+  overflow: hidden;
+  isolation: isolate;
+  border-color: #ff59cf !important;
+  background:
+    linear-gradient(135deg, #160a24 0%, #080711 47%, #102239 100%) !important;
+  box-shadow: 0 0 0 1px #65efff55, 0 0 38px #ff4ecb6b, inset 0 0 38px #4cdfff18 !important;
+}
+
+.glitch-awakening-reveal::before,
+.glitch-awakening-reveal::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.glitch-awakening-reveal::before {
+  opacity: .3;
+  background: repeating-linear-gradient(0deg, transparent 0 8px, #ff5dce12 8px 10px, transparent 10px 15px);
+}
+
+.glitch-awakening-reveal::after {
+  opacity: .15;
+  background: linear-gradient(90deg, #ff5dce3b, transparent 35%, #55eaff31 73%, transparent);
+}
+
+.glitch-awakening-reveal .awakening-sigil {
+  border-color: #ff5dce !important;
+  box-shadow: 0 0 22px #ff5dce66, inset 0 0 14px #56eaff29;
+}
+
+.glitch-awakening-reveal .awakening-effect {
+  color: #f9e8ff;
+  text-shadow: 1px 0 #ff54c8, -1px 0 #58eaff;
+}
+
+.glitch-awakening-reveal.glitch-pulse {
+  animation: cardGlitchSnap 105ms steps(2, end);
+}
+
+.glitch-awakening-reveal.glitch-pulse > * {
+  animation: cardGlitchText 105ms steps(2, end);
+}
+
+@keyframes cardGlitchSnap {
+  0% { transform: translate(0, 0); filter: none; }
+  28% { transform: translate(var(--glitch-offset-x, 4px), var(--glitch-offset-y, 1px)); filter: drop-shadow(-4px 0 var(--glitch-flare, #5cf4ff)); }
+  55% { transform: translate(calc(var(--glitch-offset-x, 4px) * -.55), 0); filter: drop-shadow(4px 0 #ff4fbd); }
+  100% { transform: translate(0, 0); filter: none; }
+}
+
+@keyframes cardGlitchText {
+  0%, 100% { clip-path: inset(0); }
+  30% { clip-path: inset(18% 0 57% 0); transform: translateX(-5px); }
+  58% { clip-path: inset(63% 0 12% 0); transform: translateX(4px); }
+}

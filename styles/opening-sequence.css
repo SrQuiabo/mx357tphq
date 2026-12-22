@@ -1,0 +1,15 @@
+/* A abertura é uma cena, não uma tela de interface. */
+#wrap .hud,
+#wrap .inventory,
+#wrap .hint,
+#wrap .key {
+  transition: opacity 180ms linear;
+}
+
+#wrap.opening-cinematic .hud,
+#wrap.opening-cinematic .inventory,
+#wrap.opening-cinematic .hint,
+#wrap.opening-cinematic .key {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}

@@ -1,0 +1,77 @@
+{
+  "version": "1.1.0",
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "left-contact",
+      "support": "left",
+      "leftLeg": "A bota violeta toca o chão à frente pelo calcanhar; joelho quase estendido.",
+      "rightLeg": "A bota ciano fica atrás, apoiada pela ponta.",
+      "body": "Altura neutra; braço direito avança e braço esquerdo recua."
+    },
+    {
+      "frame": 2,
+      "phase": "left-load",
+      "support": "left",
+      "leftLeg": "Recebe o peso e flexiona levemente o joelho.",
+      "rightLeg": "O calcanhar sobe e a bota começa a deixar o chão.",
+      "body": "Compressão máxima de dois pixels; braços continuam o contrabalanço."
+    },
+    {
+      "frame": 3,
+      "phase": "right-passing",
+      "support": "left",
+      "leftLeg": "Permanece plantada sob o quadril.",
+      "rightLeg": "Joelho dobra; bota ciano passa à frente sem tocar o chão.",
+      "body": "Retorna à altura neutra; braços se aproximam do centro."
+    },
+    {
+      "frame": 4,
+      "phase": "right-pre-contact",
+      "support": "left-toe",
+      "leftLeg": "O calcanhar sobe, mantendo apoio apenas na ponta.",
+      "rightLeg": "Avança e prepara o contato ciano do quadro 5.",
+      "body": "Elevação máxima de dois pixels."
+    },
+    {
+      "frame": 5,
+      "phase": "right-contact",
+      "support": "right",
+      "leftLeg": "A bota violeta fica atrás, apoiada pela ponta.",
+      "rightLeg": "A bota ciano toca o chão à frente pelo calcanhar.",
+      "body": "Altura neutra; braço esquerdo avança e braço direito recua."
+    },
+    {
+      "frame": 6,
+      "phase": "right-load",
+      "support": "right",
+      "leftLeg": "O calcanhar sobe e a bota começa a deixar o chão.",
+      "rightLeg": "Recebe o peso e flexiona levemente o joelho.",
+      "body": "Compressão máxima de dois pixels; braços continuam o contrabalanço."
+    },
+    {
+      "frame": 7,
+      "phase": "left-passing",
+      "support": "right",
+      "leftLeg": "Joelho dobra; bota violeta passa à frente sem tocar o chão.",
+      "rightLeg": "Permanece plantada sob o quadril.",
+      "body": "Retorna à altura neutra; braços se aproximam do centro."
+    },
+    {
+      "frame": 8,
+      "phase": "left-pre-contact",
+      "support": "right-toe",
+      "leftLeg": "Avança e prepara exatamente o contato violeta do quadro 1.",
+      "rightLeg": "O calcanhar sobe, mantendo apoio apenas na ponta.",
+      "body": "Elevação máxima de dois pixels; direção e impulso fecham o loop."
+    }
+  ],
+  "constraints": {
+    "loop": "8->1",
+    "torsoVerticalBobLogicalPixels": 2,
+    "sharedScale": true,
+    "sharedGroundBaseline": true,
+    "leftLegMarker": "violet",
+    "rightLegMarker": "cyan"
+  }
+}

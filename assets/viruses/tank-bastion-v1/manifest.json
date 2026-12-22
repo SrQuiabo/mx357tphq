@@ -1,0 +1,448 @@
+{
+  "version": 1,
+  "canvas": [
+    512,
+    512
+  ],
+  "anchor": [
+    256,
+    412
+  ],
+  "body_width": 440,
+  "animations": {
+    "walk": {
+      "atlas": "walk.png",
+      "frame_count": 8,
+      "durations_ms": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "frames": [
+        {
+          "source_bbox": [
+            21,
+            83,
+            464,
+            391
+          ],
+          "origin": [
+            36,
+            92
+          ],
+          "scaled_height": 320,
+          "track_baseline": 412,
+          "body_top": 92
+        },
+        {
+          "source_bbox": [
+            461,
+            83,
+            894,
+            391
+          ],
+          "origin": [
+            36,
+            92
+          ],
+          "scaled_height": 320,
+          "track_baseline": 412,
+          "body_top": 92
+        },
+        {
+          "source_bbox": [
+            891,
+            79,
+            1321,
+            391
+          ],
+          "origin": [
+            36,
+            92
+          ],
+          "scaled_height": 320,
+          "track_baseline": 412,
+          "body_top": 92
+        },
+        {
+          "source_bbox": [
+            1322,
+            83,
+            1756,
+            391
+          ],
+          "origin": [
+            36,
+            92
+          ],
+          "scaled_height": 320,
+          "track_baseline": 412,
+          "body_top": 92
+        },
+        {
+          "source_bbox": [
+            36,
+            501,
+            469,
+            808
+          ],
+          "origin": [
+            36,
+            92
+          ],
+          "scaled_height": 320,
+          "track_baseline": 412,
+          "body_top": 92
+        },
+        {
+          "source_bbox": [
+            468,
+            502,
+            894,
+            810
+          ],
+          "origin": [
+            36,
+            92
+          ],
+          "scaled_height": 320,
+          "track_baseline": 412,
+          "body_top": 92
+        },
+        {
+          "source_bbox": [
+            895,
+            499,
+            1315,
+            810
+          ],
+          "origin": [
+            36,
+            92
+          ],
+          "scaled_height": 321,
+          "track_baseline": 412,
+          "body_top": 92
+        },
+        {
+          "source_bbox": [
+            1326,
+            502,
+            1748,
+            808
+          ],
+          "origin": [
+            36,
+            92
+          ],
+          "scaled_height": 320,
+          "track_baseline": 412,
+          "body_top": 92
+        }
+      ]
+    },
+    "shoot": {
+      "atlas": "shoot.png",
+      "frame_count": 8,
+      "durations_ms": [
+        130,
+        130,
+        130,
+        130,
+        80,
+        100,
+        110,
+        140
+      ],
+      "frames": [
+        {
+          "source_bbox": [
+            94,
+            64,
+            514,
+            380
+          ],
+          "origin": [
+            36,
+            92
+          ],
+          "scaled_height": 320,
+          "track_baseline": 412,
+          "body_top": 92
+        },
+        {
+          "source_bbox": [
+            511,
+            66,
+            907,
+            380
+          ],
+          "origin": [
+            36,
+            92
+          ],
+          "scaled_height": 320,
+          "track_baseline": 412,
+          "body_top": 92
+        },
+        {
+          "source_bbox": [
+            899,
+            66,
+            1292,
+            380
+          ],
+          "origin": [
+            36,
+            92
+          ],
+          "scaled_height": 320,
+          "track_baseline": 412,
+          "body_top": 92
+        },
+        {
+          "source_bbox": [
+            1287,
+            64,
+            1702,
+            380
+          ],
+          "origin": [
+            36,
+            92
+          ],
+          "scaled_height": 320,
+          "track_baseline": 412,
+          "body_top": 92
+        },
+        {
+          "source_bbox": [
+            101,
+            478,
+            510,
+            791
+          ],
+          "origin": [
+            36,
+            92
+          ],
+          "scaled_height": 320,
+          "track_baseline": 412,
+          "body_top": 92
+        },
+        {
+          "source_bbox": [
+            511,
+            478,
+            904,
+            791
+          ],
+          "origin": [
+            36,
+            92
+          ],
+          "scaled_height": 320,
+          "track_baseline": 412,
+          "body_top": 92
+        },
+        {
+          "source_bbox": [
+            898,
+            478,
+            1291,
+            791
+          ],
+          "origin": [
+            36,
+            92
+          ],
+          "scaled_height": 320,
+          "track_baseline": 412,
+          "body_top": 92
+        },
+        {
+          "source_bbox": [
+            1294,
+            479,
+            1680,
+            791
+          ],
+          "origin": [
+            36,
+            92
+          ],
+          "scaled_height": 320,
+          "track_baseline": 412,
+          "body_top": 92
+        }
+      ]
+    },
+    "death": {
+      "atlas": "death.png",
+      "frame_count": 8,
+      "durations_ms": [
+        80,
+        90,
+        110,
+        120,
+        140,
+        150,
+        190,
+        320
+      ],
+      "frames": [
+        {
+          "source_ground": 411,
+          "origin": [
+            17,
+            -28
+          ],
+          "scale": [
+            1.0705596107055961,
+            1.0702341137123745
+          ],
+          "track_baseline": 412,
+          "content_bbox": [
+            36,
+            92,
+            476,
+            412
+          ]
+        },
+        {
+          "source_ground": 411,
+          "origin": [
+            18,
+            -28
+          ],
+          "scale": [
+            1.0705596107055961,
+            1.0702341137123745
+          ],
+          "track_baseline": 412,
+          "content_bbox": [
+            34,
+            89,
+            477,
+            414
+          ]
+        },
+        {
+          "source_ground": 417,
+          "origin": [
+            19,
+            -34
+          ],
+          "scale": [
+            1.0705596107055961,
+            1.0702341137123745
+          ],
+          "track_baseline": 412,
+          "content_bbox": [
+            27,
+            119,
+            485,
+            415
+          ]
+        },
+        {
+          "source_ground": 420,
+          "origin": [
+            25,
+            -37
+          ],
+          "scale": [
+            1.0705596107055961,
+            1.0702341137123745
+          ],
+          "track_baseline": 412,
+          "content_bbox": [
+            30,
+            71,
+            481,
+            415
+          ]
+        },
+        {
+          "source_ground": 373,
+          "origin": [
+            16,
+            13
+          ],
+          "scale": [
+            1.0705596107055961,
+            1.0702341137123745
+          ],
+          "track_baseline": 412,
+          "content_bbox": [
+            35,
+            82,
+            476,
+            415
+          ]
+        },
+        {
+          "source_ground": 374,
+          "origin": [
+            18,
+            12
+          ],
+          "scale": [
+            1.0705596107055961,
+            1.0702341137123745
+          ],
+          "track_baseline": 412,
+          "content_bbox": [
+            37,
+            134,
+            474,
+            416
+          ]
+        },
+        {
+          "source_ground": 375,
+          "origin": [
+            29,
+            11
+          ],
+          "scale": [
+            1.0705596107055961,
+            1.0702341137123745
+          ],
+          "track_baseline": 412,
+          "content_bbox": [
+            46,
+            171,
+            467,
+            416
+          ]
+        },
+        {
+          "source_ground": 378,
+          "origin": [
+            32,
+            7
+          ],
+          "scale": [
+            1.0705596107055961,
+            1.0702341137123745
+          ],
+          "track_baseline": 412,
+          "content_bbox": [
+            40,
+            187,
+            472,
+            416
+          ]
+        }
+      ],
+      "scale_mode": "constant; grounded tracks, collapse preserved; first frame matches walk"
+    }
+  },
+  "alpha": "Connected green-background mask, not native generator alpha"
+}

@@ -1,0 +1,22 @@
+{
+  "cell": 320,
+  "columns": 3,
+  "rows": 2,
+  "actions": {
+    "pounce": {
+      "frames": 6,
+      "src": "pounce.png",
+      "scale": 0.524822695035461
+    },
+    "roar": {
+      "frames": 6,
+      "src": "roar.png",
+      "scale": 0.5826771653543307
+    },
+    "frenzy": {
+      "frames": 6,
+      "src": "frenzy.png",
+      "scale": 0.5372050816696915
+    }
+  }
+}

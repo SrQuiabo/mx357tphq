@@ -1,0 +1,10 @@
+/* Posição estável dos controles de sistema na partida e nos menus.
+   Reserva proporcional ao texto para os botões nunca se sobreporem. */
+#wrap > :is(.audio-toggle, .fullscreen-toggle, .autofire-toggle) {
+  top: auto;
+  left: auto;
+  bottom: 10px;
+}
+#wrap > .audio-toggle { right: 12px; }
+#wrap > .fullscreen-toggle { right: calc(116px * var(--hm-type-scale, 1) + 16px); }
+#wrap > .autofire-toggle { left: 12px; right: auto; }

@@ -1,0 +1,324 @@
+/* Cartas V2 — fragmentos de código arcano exclusivos do universo de Himiko. */
+.card-offer-panel {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 50% -20%, #4d2a7840, transparent 48%),
+    linear-gradient(145deg, #151020 0%, #07070d 58%, #090611 100%);
+}
+
+.card-offer-panel::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: .18;
+  pointer-events: none;
+  background-image:
+    linear-gradient(#8edfff26 1px, transparent 1px),
+    linear-gradient(90deg, #b58aff20 1px, transparent 1px);
+  background-size: 22px 22px;
+  mask-image: linear-gradient(to bottom, #000, transparent 68%);
+}
+
+.card-offer-panel > * { position: relative; z-index: 1; }
+
+.card-offer-head {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 11px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #635176;
+  text-align: left;
+}
+
+.card-offer-kicker {
+  display: block;
+  margin-bottom: 6px;
+  color: #8edfff;
+  font: 6px/1.5 'Press Start 2P';
+  letter-spacing: 1px;
+}
+
+.card-offer-head h1 {
+  margin: 0;
+  color: #f6f1ff;
+  font: 15px/1.45 'Press Start 2P';
+  text-shadow: 2px 2px #442866, 0 0 12px #b58aff55;
+}
+
+.card-offer-status {
+  max-width: 340px;
+  color: #bcb0ca;
+  font: 6px/1.75 'Press Start 2P';
+  text-align: right;
+}
+
+.card-offer-status b { color: #ffe29a; }
+
+.card-protocol-grid { align-items: stretch; }
+
+.himiko-card {
+  --card-color: #b58aff;
+  --card-min: 258px;
+  isolation: isolate;
+  position: relative;
+  min-width: 0;
+  min-height: var(--card-min) !important;
+  padding: 10px 11px 12px;
+  overflow: hidden;
+  border: 0 !important;
+  clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--card-color) 15%, transparent), transparent 38%),
+    repeating-linear-gradient(0deg, #ffffff08 0 1px, transparent 1px 5px),
+    linear-gradient(145deg, #11101a, #06070c 72%);
+  box-shadow:
+    inset 0 0 0 2px var(--card-color),
+    inset 0 -30px 42px #0008,
+    5px 6px 0 #020205;
+  color: #eee8ff;
+  text-align: left;
+  transform: translateY(0);
+  transition: transform .13s steps(3, end), filter .13s linear;
+}
+
+.himiko-card::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  left: -25%;
+  top: 37%;
+  width: 150%;
+  height: 1px;
+  opacity: .3;
+  background: linear-gradient(90deg, transparent, var(--card-color), transparent);
+  box-shadow: 0 18px var(--card-color), 0 36px var(--card-color);
+  transform: rotate(-18deg);
+}
+
+.himiko-card::after {
+  content: '0101  HMK  1100';
+  position: absolute;
+  right: 9px;
+  bottom: 5px;
+  color: color-mix(in srgb, var(--card-color) 48%, transparent);
+  font: 3px/1 'Press Start 2P';
+  letter-spacing: 1px;
+  pointer-events: none;
+}
+
+.himiko-card:hover,
+.himiko-card:focus-visible {
+  transform: translateY(-5px);
+  filter: brightness(1.18);
+  outline: none;
+  box-shadow:
+    inset 0 0 0 2px #fff,
+    inset 0 -32px 44px #0008,
+    0 0 20px color-mix(in srgb, var(--card-color) 48%, transparent),
+    6px 8px 0 #020205;
+}
+
+.card-topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 19px;
+  gap: 7px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid color-mix(in srgb, var(--card-color) 55%, #201a2a);
+}
+
+.card-code {
+  color: var(--card-color);
+  font: 5px/1 'Press Start 2P';
+  letter-spacing: 1px;
+}
+
+.himiko-card .owned {
+  position: static;
+  flex: none;
+  padding: 4px 5px;
+  border: 1px solid var(--card-color);
+  background: #05050bd9;
+  color: #f7f2ff;
+  font: 6px/1 'Press Start 2P';
+}
+
+.card-emblem {
+  position: relative;
+  width: 72px;
+  height: 72px;
+  margin: 10px auto 8px;
+  display: grid;
+  place-items: center;
+  color: var(--card-color);
+  background: radial-gradient(circle, color-mix(in srgb, var(--card-color) 20%, #090811), #07070d 67%);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--card-color) 70%, transparent);
+}
+
+.card-emblem::before,
+.card-emblem::after {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  border: 1px solid var(--card-color);
+  transform: rotate(45deg);
+  opacity: .7;
+}
+
+.card-emblem::after {
+  inset: 17px;
+  border-style: dashed;
+  transform: rotate(22.5deg);
+  opacity: .48;
+}
+
+.himiko-card:hover .card-emblem::after { animation:card-protocol-spin 3.4s linear infinite; }
+
+.card-emblem .icon {
+  position: relative;
+  z-index: 1;
+  font-size: 28px;
+  color: #fff;
+  text-shadow: 0 0 7px var(--card-color), 2px 2px #000;
+}
+
+.himiko-card .card-family {
+  display: block;
+  width: max-content;
+  max-width: 100%;
+  margin: 0 0 6px;
+  padding: 3px 5px;
+  border: 0;
+  border-left: 3px solid var(--card-color);
+  background: color-mix(in srgb, var(--card-color) 12%, #07070d);
+  color: var(--card-color);
+  font: 6px/1.35 'Press Start 2P';
+  letter-spacing: .5px;
+}
+
+.himiko-card h2 {
+  min-height: 34px;
+  margin: 0 0 7px;
+  color: #fff;
+  font: 11px/1.5 'Press Start 2P';
+  text-shadow: 2px 2px #18101f;
+}
+
+.himiko-card .card-primary {
+  min-height: 70px;
+  margin: 0 !important;
+  padding: 8px 8px 7px;
+  border: 0;
+  border-left: 2px solid var(--card-color);
+  background: #030408c9;
+  color: #e9e4ef !important;
+  font: 8px/1.7 'Press Start 2P';
+}
+
+.himiko-card .card-primary strong {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--card-color);
+  font-size: 6px;
+  letter-spacing: .7px;
+}
+
+.card-tags {
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+  margin-top: 7px;
+  padding-bottom: 6px;
+  flex-wrap: wrap;
+}
+
+.card-tag {
+  padding: 3px 4px;
+  border: 1px solid currentColor;
+  background: #07070dcc;
+  font: 6px/1.5 'Press Start 2P';
+}
+
+.class-synergy {
+  background: linear-gradient(90deg, color-mix(in srgb, currentColor 13%, #07070d), #07070dcc);
+  box-shadow: inset 2px 0 currentColor;
+}
+
+.class-synergy-copy,
+.card-result-synergy {
+  display: block;
+  margin-top: 7px;
+  padding: 7px 8px;
+  border-left: 2px solid currentColor;
+  background: #05050bc7;
+  font-size: 7px;
+  line-height: 1.65;
+}
+
+.card-aspect {
+  width: 100%;
+  color: #d5c8e3;
+  font: 7px/1.65 'Press Start 2P';
+}
+
+.card-aspect b { color: var(--aspect-color, #d5c8e3); }
+
+.card-compact {
+  --card-min: 184px;
+  padding: 8px;
+}
+
+.card-compact .card-topline { min-height: 16px; padding-bottom: 4px; }
+.card-compact .card-code { font-size: 4px; }
+.card-compact .owned { padding: 3px 4px; font-size: 4.5px; }
+.card-compact .card-emblem { width: 39px; height: 39px; margin: 5px auto; }
+.card-compact .card-emblem::before { inset: 6px; }
+.card-compact .card-emblem::after { inset: 12px; }
+.card-compact .card-emblem .icon { font-size: 18px; }
+.card-compact .card-family { margin-bottom: 4px; padding: 2px 4px; font-size: 4.5px; }
+.card-compact h2 { min-height: 24px; margin-bottom: 4px; font-size: 7.5px; line-height: 1.45; }
+.card-compact .card-primary { min-height: 48px; padding: 6px; font-size: 6px; line-height: 1.55; }
+.card-compact .card-primary strong { margin-bottom: 3px; font-size: 4.5px; }
+.card-compact .card-tags { margin-top: 5px; }
+.card-compact .card-aspect { font-size: 4.5px; line-height: 1.45; }
+.card-compact .card-tag { padding: 2px 3px; font-size: 4px; }
+.card-compact::after { display: none; }
+
+.himiko-card.card-special {
+  --card-color: #ffd45c !important;
+  background:
+    radial-gradient(circle at 50% 30%, #ffe89c20, transparent 34%),
+    repeating-linear-gradient(0deg, #fff4ba0a 0 1px, transparent 1px 5px),
+    linear-gradient(145deg, #2f210b, #080706 72%) !important;
+}
+
+.himiko-card.card-special::after { content: '✦ ARQUIVO DOURADO ✦'; }
+.himiko-card.card-special .card-emblem { box-shadow: inset 0 0 0 1px #ffe9a5, 0 0 17px #ffc94d42; }
+
+.card-roll-panel .card-roll-summary { position: relative; overflow: hidden; }
+.card-roll-panel .card-roll-summary::after {
+  content: 'D20 // CALIBRAÇÃO DE DESTINO';
+  display: block;
+  margin-top: 8px;
+  color: #6f647d;
+  font: 4px/1.4 'Press Start 2P';
+  text-align: right;
+}
+
+@keyframes card-protocol-spin { to { transform: rotate(382.5deg); } }
+
+@media (max-width: 720px) {
+  .card-offer-head { display: block; }
+  .card-offer-status { margin-top: 7px; text-align: left; }
+  .himiko-card { --card-min: 190px; padding: 7px; }
+  .card-emblem { width: 48px; height: 48px; }
+  .card-emblem .icon { font-size: 20px; }
+  .himiko-card h2 { min-height: 27px; font-size: 8px; }
+  .himiko-card .card-primary { min-height: 54px; font-size: 6px; }
+  .himiko-card .card-aspect { font-size: 5px; }
+}
+.fragment-balance{display:flex;align-items:center;justify-content:center;gap:7px;margin:0 auto 12px;padding:8px 13px;width:max-content;border:1px solid #e7bd58;background:#120d18;color:#f7e8b0;font:7px "Press Start 2P";letter-spacing:.4px;box-shadow:0 0 14px #ffd45c22}.fragment-balance span{color:#ffd45c;font-size:13px}.fragment-balance b{color:#fff3a8;font-size:10px}.fragment-balance-compact{display:inline-flex;margin:0 8px 0 0;padding:7px 10px}.fragment-shop{display:flex;align-items:center;justify-content:center;gap:7px;flex-wrap:wrap;margin:10px 0 14px}.fragment-shop .btn,.dice-fragment-shop .btn{margin:0}.fragment-action{display:inline-flex;align-items:center;gap:5px}.fragment-action span{color:#ffd45c}.fragment-action small{color:#9e90ad;font:5px "Press Start 2P";white-space:nowrap}.fragment-action:disabled{opacity:.34;filter:grayscale(.75);cursor:not-allowed}.fragment-interest{flex-basis:100%;margin-top:2px;color:#9e90ad;font:5px "Press Start 2P";letter-spacing:.25px;text-align:center}.dice-fragment-shop{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin:12px auto 4px;padding-top:9px;border-top:1px solid #4f3b65}.dice-fragment-shop .fragment-balance{margin:0}

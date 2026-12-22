@@ -1,0 +1,539 @@
+{
+  "canvas": [
+    384,
+    384
+  ],
+  "anchor": {
+    "x": 192,
+    "baseline_y": 334
+  },
+  "background": "true RGBA after chroma-key extraction from #00FF00",
+  "animations": {
+    "idle": {
+      "frame_count": 4,
+      "durations_ms": [
+        160,
+        160,
+        160,
+        160
+      ],
+      "source": "C:\\Users\\silicio\\.codex\\generated_images\\019ff79e-0924-76e2-a6b7-577ade28fab8\\exec-490de2cd-fe0e-4918-8ceb-e9314f68c322.png",
+      "atlas": "duelist-idle-4frames-rgba-v1.png",
+      "frames": [
+        {
+          "source_bbox": [
+            65,
+            142,
+            543,
+            590
+          ],
+          "scale": 0.625,
+          "origin": [
+            43,
+            54
+          ],
+          "content_bbox": [
+            43,
+            54,
+            342,
+            334
+          ]
+        },
+        {
+          "source_bbox": [
+            0,
+            164,
+            543,
+            590
+          ],
+          "scale": 0.625,
+          "origin": [
+            23,
+            68
+          ],
+          "content_bbox": [
+            23,
+            68,
+            362,
+            334
+          ]
+        },
+        {
+          "source_bbox": [
+            0,
+            144,
+            513,
+            592
+          ],
+          "scale": 0.625,
+          "origin": [
+            32,
+            54
+          ],
+          "content_bbox": [
+            32,
+            54,
+            353,
+            334
+          ]
+        },
+        {
+          "source_bbox": [
+            65,
+            142,
+            543,
+            590
+          ],
+          "scale": 0.625,
+          "origin": [
+            43,
+            54
+          ],
+          "content_bbox": [
+            43,
+            54,
+            342,
+            334
+          ],
+          "loop_duplicate_of": 1
+        }
+      ]
+    },
+    "walk": {
+      "frame_count": 6,
+      "durations_ms": [
+        82,
+        82,
+        82,
+        82,
+        82,
+        82
+      ],
+      "source": "C:\\Users\\silicio\\.codex\\generated_images\\019ff79e-0924-76e2-a6b7-577ade28fab8\\exec-f6cca5a4-bcef-4a6b-908a-d8fb7c10b184.png",
+      "atlas": "duelist-walk-6frames-rgba-v1.png",
+      "frames": [
+        {
+          "source_bbox": [
+            8,
+            181,
+            362,
+            540
+          ],
+          "scale": 0.779944,
+          "origin": [
+            54,
+            54
+          ],
+          "content_bbox": [
+            54,
+            54,
+            330,
+            334
+          ]
+        },
+        {
+          "source_bbox": [
+            0,
+            186,
+            362,
+            538
+          ],
+          "scale": 0.779944,
+          "origin": [
+            51,
+            59
+          ],
+          "content_bbox": [
+            51,
+            59,
+            333,
+            334
+          ]
+        },
+        {
+          "source_bbox": [
+            0,
+            181,
+            362,
+            538
+          ],
+          "scale": 0.779944,
+          "origin": [
+            51,
+            56
+          ],
+          "content_bbox": [
+            51,
+            56,
+            333,
+            334
+          ]
+        },
+        {
+          "source_bbox": [
+            0,
+            186,
+            361,
+            540
+          ],
+          "scale": 0.779944,
+          "origin": [
+            51,
+            58
+          ],
+          "content_bbox": [
+            51,
+            58,
+            333,
+            334
+          ]
+        },
+        {
+          "source_bbox": [
+            7,
+            182,
+            362,
+            538
+          ],
+          "scale": 0.779944,
+          "origin": [
+            54,
+            56
+          ],
+          "content_bbox": [
+            54,
+            56,
+            331,
+            334
+          ]
+        },
+        {
+          "source_bbox": [
+            0,
+            188,
+            351,
+            538
+          ],
+          "scale": 0.779944,
+          "origin": [
+            55,
+            61
+          ],
+          "content_bbox": [
+            55,
+            61,
+            329,
+            334
+          ]
+        }
+      ]
+    },
+    "attack": {
+      "frame_count": 5,
+      "durations_ms": [
+        90,
+        115,
+        70,
+        90,
+        120
+      ],
+      "source": "C:\\Users\\silicio\\.codex\\generated_images\\019ff79e-0924-76e2-a6b7-577ade28fab8\\exec-af5af037-5769-4072-9488-180986bad122.png",
+      "atlas": "duelist-attack-5frames-rgba-v1.png",
+      "frames": [
+        {
+          "source_bbox": [
+            33,
+            199,
+            434,
+            556
+          ],
+          "scale": 0.784314,
+          "origin": [
+            35,
+            54
+          ],
+          "content_bbox": [
+            35,
+            54,
+            350,
+            334
+          ]
+        },
+        {
+          "source_bbox": [
+            0,
+            203,
+            435,
+            563
+          ],
+          "scale": 0.784314,
+          "origin": [
+            22,
+            52
+          ],
+          "content_bbox": [
+            22,
+            52,
+            363,
+            334
+          ]
+        },
+        {
+          "source_bbox": [
+            0,
+            204,
+            409,
+            523
+          ],
+          "scale": 0.784314,
+          "origin": [
+            32,
+            84
+          ],
+          "content_bbox": [
+            32,
+            84,
+            353,
+            334
+          ]
+        },
+        {
+          "source_bbox": [
+            29,
+            207,
+            398,
+            529
+          ],
+          "scale": 0.784314,
+          "origin": [
+            48,
+            81
+          ],
+          "content_bbox": [
+            48,
+            81,
+            337,
+            334
+          ]
+        },
+        {
+          "source_bbox": [
+            17,
+            202,
+            420,
+            558
+          ],
+          "scale": 0.784314,
+          "origin": [
+            34,
+            55
+          ],
+          "content_bbox": [
+            34,
+            55,
+            350,
+            334
+          ]
+        }
+      ]
+    },
+    "hurt": {
+      "frame_count": 3,
+      "durations_ms": [
+        70,
+        90,
+        100
+      ],
+      "source": "C:\\Users\\silicio\\.codex\\generated_images\\019ff79e-0924-76e2-a6b7-577ade28fab8\\exec-67facc70-9fbd-4102-9b91-2a5cb7df87b5.png",
+      "atlas": "duelist-hurt-3frames-rgba-v1.png",
+      "frames": [
+        {
+          "source_bbox": [
+            73,
+            90,
+            720,
+            621
+          ],
+          "scale": 0.527307,
+          "origin": [
+            22,
+            54
+          ],
+          "content_bbox": [
+            22,
+            54,
+            363,
+            334
+          ]
+        },
+        {
+          "source_bbox": [
+            32,
+            92,
+            713,
+            594
+          ],
+          "scale": 0.527307,
+          "origin": [
+            13,
+            69
+          ],
+          "content_bbox": [
+            13,
+            69,
+            372,
+            334
+          ]
+        },
+        {
+          "source_bbox": [
+            58,
+            89,
+            708,
+            621
+          ],
+          "scale": 0.527307,
+          "origin": [
+            21,
+            53
+          ],
+          "content_bbox": [
+            21,
+            53,
+            364,
+            334
+          ]
+        }
+      ]
+    },
+    "death": {
+      "frame_count": 6,
+      "durations_ms": [
+        80,
+        95,
+        95,
+        100,
+        120,
+        160
+      ],
+      "source": "C:\\Users\\silicio\\.codex\\generated_images\\019ff79e-0924-76e2-a6b7-577ade28fab8\\exec-74051c7b-d160-4273-b119-91875a9f73c2.png",
+      "atlas": "duelist-death-6frames-rgba-v1.png",
+      "frames": [
+        {
+          "source_bbox": [
+            11,
+            208,
+            362,
+            509
+          ],
+          "scale": 0.930233,
+          "origin": [
+            29,
+            54
+          ],
+          "content_bbox": [
+            29,
+            54,
+            356,
+            334
+          ]
+        },
+        {
+          "source_bbox": [
+            0,
+            233,
+            362,
+            503
+          ],
+          "scale": 0.930233,
+          "origin": [
+            24,
+            83
+          ],
+          "content_bbox": [
+            24,
+            83,
+            361,
+            334
+          ]
+        },
+        {
+          "source_bbox": [
+            0,
+            241,
+            362,
+            501
+          ],
+          "scale": 0.930233,
+          "origin": [
+            24,
+            92
+          ],
+          "content_bbox": [
+            24,
+            92,
+            361,
+            334
+          ]
+        },
+        {
+          "source_bbox": [
+            0,
+            230,
+            362,
+            497
+          ],
+          "scale": 0.930233,
+          "origin": [
+            24,
+            86
+          ],
+          "content_bbox": [
+            24,
+            86,
+            361,
+            334
+          ]
+        },
+        {
+          "source_bbox": [
+            0,
+            312,
+            362,
+            484
+          ],
+          "scale": 0.930233,
+          "origin": [
+            24,
+            174
+          ],
+          "content_bbox": [
+            24,
+            174,
+            361,
+            334
+          ]
+        },
+        {
+          "source_bbox": [
+            0,
+            415,
+            336,
+            485
+          ],
+          "scale": 0.930233,
+          "origin": [
+            36,
+            269
+          ],
+          "content_bbox": [
+            36,
+            269,
+            349,
+            334
+          ]
+        }
+      ]
+    }
+  }
+}

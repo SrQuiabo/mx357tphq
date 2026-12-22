@@ -1,0 +1,19 @@
+{
+  "cell": 320,
+  "columns": 3,
+  "rows": 2,
+  "anchorY": 308,
+  "frames": 12,
+  "actions": {
+    "emerge": {
+      "src": "emerge.png",
+      "frames": 6,
+      "scale": 0.5896414342629482
+    },
+    "overload": {
+      "src": "overload.png",
+      "frames": 6,
+      "scale": 0.5896414342629482
+    }
+  }
+}

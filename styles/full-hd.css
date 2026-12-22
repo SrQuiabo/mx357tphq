@@ -1,0 +1,8 @@
+/* Canvas e mundo mantêm a geometria original. A escala de UI vive nos menus. */
+#wrap {
+  width: min(96vw, 170.6667vh, 1920px);
+  max-width: 1920px;
+}
+canvas[data-render-scale="2"] {
+  image-rendering: auto;
+}

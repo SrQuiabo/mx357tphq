@@ -1,0 +1,28 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><base href="/"><title>Anjo do Cárcere — animações</title>
+<style>body{margin:0;background:#151115;color:#fff0db;font:16px system-ui}header{padding:22px 28px}h1{margin:0 0 8px;font-size:27px}p{color:#cdbba7}button,select{padding:10px 14px;margin:4px;background:#39261e;color:#ffe9ce;border:1px solid #98613b;border-radius:5px;cursor:pointer}button.active{background:#9c4b1c}canvas{display:block;width:min(100%,1100px);margin:auto;image-rendering:pixelated}#status{margin-left:12px;color:#ffc478}</style>
+<header><h1>Anjo do Cárcere</h1><p>36 quadros desenhados · transparência por máscara · cárcere e descarga sincronizadas. Prévia isolada, sem alterar a partida.</p><div id="controls"></div><button id="pause">Pausar</button><button id="step">Próximo quadro</button><label><input type="checkbox" id="grid"> Guias de alinhamento</label><label><input type="checkbox" id="light"> Fundo claro</label><span id="status">Carregando…</span></header>
+<canvas width="1100" height="620"></canvas>
+<script>
+let x=document.querySelector('canvas').getContext('2d'),paused=false,state='play',P={freeze:0},screenShake=0,enemy;
+let traps=[];let enemyShoot=()=>{},executeBossSignature=e=>{for(let i=0;i<5;i++)traps.push({x:e.x+Math.cos(i*6.283/5)*110,y:e.y+Math.sin(i*6.283/5)*90,r:13,life:5.5})},updateEnemy=()=>{},kill=e=>{e.dead=true},drawBossChargeTheme=()=>{},drawBossIdentity=()=>{},drawDetailedVirus=()=>{},hasDetailedVirus=()=>false;
+globalThis.HimikoSettings={get:()=>({screenShake:false})};
+</script><script src="src/rendering/ransomware-animation.js?v=1.0.0"></script>
+<script>
+let mode='idle',elapsed=0,previous=0,last=performance.now();const api=HimikoRansomwareAnimation;
+function reset(m=mode){mode=m;traps=[];elapsed=previous=0;enemy={boss:true,bossIdentity:3,x:275,y:175,hp:100,max:100,identityStage:1,identityShield:0,identityCharge:0,tele:0,presentationTeleMax:.9,presentationChargeMax:1.2,attack:m};paused=false;
+if(m==='hurt'){api.tick(enemy,0);enemy.hp=80}if(m==='death')kill(enemy);document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('active',b.dataset.mode===m));document.querySelector('#pause').textContent='Pausar'}
+for(const [m,label] of [['idle','Flutuação'],['move','Deslocamento'],['nova','Anel'],['spiral','Espiral'],['sweep','Varredura'],['seekers','Perseguidores'],['special','Cárcere'],['hurt','Dano'],['death','Derrota']]){const b=document.createElement('button');b.textContent=label;b.dataset.mode=m;b.onclick=()=>reset(m);document.querySelector('#controls').append(b)}
+reset();document.querySelector('#pause').onclick=()=>{paused=!paused;document.querySelector('#pause').textContent=paused?'Continuar':'Pausar'};
+function advance(dt){elapsed+=dt;traps.forEach(t=>{t.life-=dt;t.arm=Math.max(0,(t.arm||0)-dt)});traps=traps.filter(t=>t.life>0);enemy.entering=mode==='move';enemy.x=275+(mode==='move'?Math.sin(elapsed)*35:0);
+if(['nova','spiral','sweep','seekers'].includes(mode)){const c=elapsed%2.3;enemy.tele=c<.9?.9-c:0;if(previous%2.3<.9&&c>=.9)enemyShoot(enemy)}
+if(mode==='special'){const c=elapsed%6.4;enemy.identityCharge=c<1.2?1.2-c:0;enemy.identityShield=0;if(previous%6.4<1.2&&c>=1.2)executeBossSignature(enemy)}
+if(mode==='hurt'&&elapsed>1.5)reset(mode);
+updateEnemy(enemy,dt);previous=elapsed;if(mode==='death'&&elapsed>2.4)reset(mode)}
+document.querySelector('#step').onclick=()=>{paused=false;advance(.06);paused=true;document.querySelector('#pause').textContent='Continuar'};
+function loop(now){const dt=Math.min(.05,(now-last)/1000);last=now;if(!paused)advance(dt);x.resetTransform();x.fillStyle=document.querySelector('#light').checked?'#ddd4c9':'#19151c';x.fillRect(0,0,1100,620);x.scale(2,2);
+x.fillStyle='#0003';x.beginPath();x.ellipse(enemy.x,235,57,9,0,0,Math.PI*2);x.fill();traps.forEach(t=>api.drawTrap(t));api.draw(enemy);
+if(document.querySelector('#grid').checked){x.strokeStyle='#81bfcb';x.lineWidth=.5;x.beginPath();x.moveTo(enemy.x-95,enemy.y);x.lineTo(enemy.x+95,enemy.y);x.moveTo(enemy.x,enemy.y-95);x.lineTo(enemy.x,enemy.y+95);x.stroke();x.strokeRect(enemy.x-84,enemy.y-168*248/512,168,168)}
+const q=api.snapshot(enemy);document.querySelector('#status').textContent=api.ready()?`${q.state} · quadro ${q.frame+1}/6${q.shield?' · defesa ativa':''}`:'Carregando atlas…';requestAnimationFrame(loop)}requestAnimationFrame(loop);
+</script></html>
+
+

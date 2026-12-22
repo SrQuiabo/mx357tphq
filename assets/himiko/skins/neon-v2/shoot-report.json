@@ -1,0 +1,289 @@
+{
+  "version": "neon-v2-shoot-hd-3",
+  "output": "assets/himiko/skins/neon-v2/himiko_shoot_neon_v2.png",
+  "width": 1536,
+  "height": 768,
+  "cols": 4,
+  "rows": 2,
+  "frames": 8,
+  "cellW": 384,
+  "cellH": 384,
+  "pivotX": 192,
+  "groundY": 356,
+  "density": 4,
+  "scale": 0.7123287671232876,
+  "anchorMode": "root",
+  "preserveBodyScale": true,
+  "alphaMin": 0,
+  "alphaMax": 254,
+  "sourceMaxWidth": 386,
+  "sourceMaxHeight": 438,
+  "sourceCuts": {
+    "xCuts": [
+      0,
+      360,
+      728,
+      1121,
+      1536
+    ],
+    "yCuts": [
+      0,
+      492,
+      1024
+    ],
+    "xBands": [
+      [
+        26,
+        341
+      ],
+      [
+        380,
+        700
+      ],
+      [
+        756,
+        1107
+      ],
+      [
+        1135,
+        1525
+      ]
+    ],
+    "yBands": [
+      [
+        29,
+        466
+      ],
+      [
+        519,
+        957
+      ]
+    ]
+  },
+  "framesReport": [
+    {
+      "index": 0,
+      "sourceRegion": {
+        "left": 0,
+        "top": 0,
+        "width": 360,
+        "height": 492
+      },
+      "sourceBounds": {
+        "minX": 32,
+        "minY": 33,
+        "maxX": 337,
+        "maxY": 466,
+        "width": 306,
+        "height": 434,
+        "pixels": 63393
+      },
+      "anchorSource": 200.5,
+      "anchorOutput": 192.04248366013073,
+      "rootDrift": 0.042483660130727685,
+      "width": 218,
+      "height": 309,
+      "left": 72,
+      "top": 47,
+      "rightMargin": 94,
+      "bottomMargin": 28,
+      "groundY": 356
+    },
+    {
+      "index": 1,
+      "sourceRegion": {
+        "left": 360,
+        "top": 0,
+        "width": 368,
+        "height": 492
+      },
+      "sourceBounds": {
+        "minX": 30,
+        "minY": 32,
+        "maxX": 340,
+        "maxY": 466,
+        "width": 311,
+        "height": 435,
+        "pixels": 63818
+      },
+      "anchorSource": 198,
+      "anchorOutput": 191.92282958199357,
+      "rootDrift": -0.07717041800643187,
+      "width": 222,
+      "height": 310,
+      "left": 72,
+      "top": 46,
+      "rightMargin": 90,
+      "bottomMargin": 28,
+      "groundY": 356
+    },
+    {
+      "index": 2,
+      "sourceRegion": {
+        "left": 728,
+        "top": 0,
+        "width": 393,
+        "height": 492
+      },
+      "sourceBounds": {
+        "minX": 28,
+        "minY": 29,
+        "maxX": 379,
+        "maxY": 466,
+        "width": 352,
+        "height": 438,
+        "pixels": 65670
+      },
+      "anchorSource": 198,
+      "anchorOutput": 192.2215909090909,
+      "rootDrift": 0.2215909090909065,
+      "width": 251,
+      "height": 312,
+      "left": 71,
+      "top": 44,
+      "rightMargin": 62,
+      "bottomMargin": 28,
+      "groundY": 356
+    },
+    {
+      "index": 3,
+      "sourceRegion": {
+        "left": 1121,
+        "top": 0,
+        "width": 415,
+        "height": 492
+      },
+      "sourceBounds": {
+        "minX": 19,
+        "minY": 31,
+        "maxX": 404,
+        "maxY": 466,
+        "width": 386,
+        "height": 436,
+        "pixels": 67908
+      },
+      "anchorSource": 209.5,
+      "anchorOutput": 191.71891191709844,
+      "rootDrift": -0.2810880829015616,
+      "width": 275,
+      "height": 311,
+      "left": 56,
+      "top": 45,
+      "rightMargin": 53,
+      "bottomMargin": 28,
+      "groundY": 356
+    },
+    {
+      "index": 4,
+      "sourceRegion": {
+        "left": 0,
+        "top": 492,
+        "width": 360,
+        "height": 532
+      },
+      "sourceBounds": {
+        "minX": 26,
+        "minY": 29,
+        "maxX": 341,
+        "maxY": 465,
+        "width": 316,
+        "height": 437,
+        "pixels": 64203
+      },
+      "anchorSource": 206,
+      "anchorOutput": 192.16455696202533,
+      "rootDrift": 0.16455696202532977,
+      "width": 225,
+      "height": 311,
+      "left": 64,
+      "top": 45,
+      "rightMargin": 95,
+      "bottomMargin": 28,
+      "groundY": 356
+    },
+    {
+      "index": 5,
+      "sourceRegion": {
+        "left": 360,
+        "top": 492,
+        "width": 368,
+        "height": 532
+      },
+      "sourceBounds": {
+        "minX": 20,
+        "minY": 28,
+        "maxX": 339,
+        "maxY": 464,
+        "width": 320,
+        "height": 437,
+        "pixels": 64899
+      },
+      "anchorSource": 206,
+      "anchorOutput": 191.525,
+      "rootDrift": -0.4749999999999943,
+      "width": 228,
+      "height": 311,
+      "left": 59,
+      "top": 45,
+      "rightMargin": 97,
+      "bottomMargin": 28,
+      "groundY": 356
+    },
+    {
+      "index": 6,
+      "sourceRegion": {
+        "left": 728,
+        "top": 492,
+        "width": 393,
+        "height": 532
+      },
+      "sourceBounds": {
+        "minX": 31,
+        "minY": 27,
+        "maxX": 339,
+        "maxY": 464,
+        "width": 309,
+        "height": 438,
+        "pixels": 63069
+      },
+      "anchorSource": 197,
+      "anchorOutput": 192.18770226537217,
+      "rootDrift": 0.18770226537216672,
+      "width": 220,
+      "height": 312,
+      "left": 74,
+      "top": 44,
+      "rightMargin": 90,
+      "bottomMargin": 28,
+      "groundY": 356
+    },
+    {
+      "index": 7,
+      "sourceRegion": {
+        "left": 1121,
+        "top": 492,
+        "width": 415,
+        "height": 532
+      },
+      "sourceBounds": {
+        "minX": 14,
+        "minY": 28,
+        "maxX": 321,
+        "maxY": 464,
+        "width": 308,
+        "height": 437,
+        "pixels": 63151
+      },
+      "anchorSource": 184.5,
+      "anchorOutput": 192.23214285714286,
+      "rootDrift": 0.2321428571428612,
+      "width": 219,
+      "height": 311,
+      "left": 71,
+      "top": 45,
+      "rightMargin": 94,
+      "bottomMargin": 28,
+      "groundY": 356
+    }
+  ]
+}

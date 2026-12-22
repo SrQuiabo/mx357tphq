@@ -1,0 +1,314 @@
+{
+  "version": "1.0.0",
+  "canvas": [
+    512,
+    512
+  ],
+  "anchor": {
+    "x": 256,
+    "y": 256
+  },
+  "background": "true RGBA after connected chroma-key extraction from #00FF00",
+  "animations": {
+    "run": {
+      "frame_count": 8,
+      "durations_ms": [
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76
+      ],
+      "source": "C:\\Users\\silicio\\.codex\\generated_images\\019ff79e-0924-76e2-a6b7-577ade28fab8\\exec-eae8277e-91fc-4d38-ad6a-c8804ed2894e.png",
+      "atlas": "process-assassin-run-8frames-rgba-v1.png",
+      "preview": "process-assassin-run-preview-v1.gif",
+      "frames": [
+        {
+          "source_bbox": [
+            57,
+            87,
+            404,
+            440
+          ],
+          "scale": 1.240793,
+          "origin": [
+            41,
+            37
+          ],
+          "content_bbox": [
+            41,
+            37,
+            472,
+            475
+          ]
+        },
+        {
+          "source_bbox": [
+            35,
+            79,
+            374,
+            440
+          ],
+          "scale": 1.240793,
+          "origin": [
+            46,
+            32
+          ],
+          "content_bbox": [
+            46,
+            32,
+            467,
+            480
+          ]
+        },
+        {
+          "source_bbox": [
+            22,
+            78,
+            307,
+            440
+          ],
+          "scale": 1.240793,
+          "origin": [
+            79,
+            32
+          ],
+          "content_bbox": [
+            79,
+            32,
+            433,
+            481
+          ]
+        },
+        {
+          "source_bbox": [
+            8,
+            98,
+            366,
+            440
+          ],
+          "scale": 1.240793,
+          "origin": [
+            34,
+            44
+          ],
+          "content_bbox": [
+            34,
+            44,
+            478,
+            468
+          ]
+        },
+        {
+          "source_bbox": [
+            61,
+            41,
+            394,
+            363
+          ],
+          "scale": 1.240793,
+          "origin": [
+            50,
+            56
+          ],
+          "content_bbox": [
+            50,
+            56,
+            463,
+            456
+          ]
+        },
+        {
+          "source_bbox": [
+            41,
+            28,
+            357,
+            363
+          ],
+          "scale": 1.240793,
+          "origin": [
+            60,
+            48
+          ],
+          "content_bbox": [
+            60,
+            48,
+            452,
+            464
+          ]
+        },
+        {
+          "source_bbox": [
+            28,
+            24,
+            333,
+            365
+          ],
+          "scale": 1.240793,
+          "origin": [
+            67,
+            45
+          ],
+          "content_bbox": [
+            67,
+            45,
+            445,
+            468
+          ]
+        },
+        {
+          "source_bbox": [
+            2,
+            14,
+            330,
+            363
+          ],
+          "scale": 1.240793,
+          "origin": [
+            53,
+            40
+          ],
+          "content_bbox": [
+            53,
+            40,
+            460,
+            473
+          ]
+        }
+      ]
+    },
+    "death": {
+      "frame_count": 6,
+      "durations_ms": [
+        82,
+        88,
+        94,
+        105,
+        130,
+        190
+      ],
+      "source": "C:\\Users\\silicio\\.codex\\generated_images\\019ff79e-0924-76e2-a6b7-577ade28fab8\\exec-736dd324-921a-4ddb-adda-0d9ff2e2deb5.png",
+      "atlas": "process-assassin-death-6frames-rgba-v1.png",
+      "preview": "process-assassin-death-preview-v1.gif",
+      "frames": [
+        {
+          "source_bbox": [
+            98,
+            37,
+            414,
+            512
+          ],
+          "scale": 0.922105,
+          "origin": [
+            111,
+            37
+          ],
+          "content_bbox": [
+            111,
+            37,
+            402,
+            475
+          ]
+        },
+        {
+          "source_bbox": [
+            46,
+            40,
+            397,
+            506
+          ],
+          "scale": 0.922105,
+          "origin": [
+            94,
+            41
+          ],
+          "content_bbox": [
+            94,
+            41,
+            418,
+            471
+          ]
+        },
+        {
+          "source_bbox": [
+            38,
+            35,
+            385,
+            506
+          ],
+          "scale": 0.922105,
+          "origin": [
+            96,
+            39
+          ],
+          "content_bbox": [
+            96,
+            39,
+            416,
+            473
+          ]
+        },
+        {
+          "source_bbox": [
+            96,
+            39,
+            420,
+            440
+          ],
+          "scale": 0.922105,
+          "origin": [
+            107,
+            71
+          ],
+          "content_bbox": [
+            107,
+            71,
+            406,
+            441
+          ]
+        },
+        {
+          "source_bbox": [
+            53,
+            110,
+            397,
+            434
+          ],
+          "scale": 0.922105,
+          "origin": [
+            98,
+            107
+          ],
+          "content_bbox": [
+            98,
+            107,
+            415,
+            406
+          ]
+        },
+        {
+          "source_bbox": [
+            44,
+            188,
+            362,
+            423
+          ],
+          "scale": 0.922105,
+          "origin": [
+            110,
+            148
+          ],
+          "content_bbox": [
+            110,
+            148,
+            403,
+            365
+          ]
+        }
+      ]
+    }
+  }
+}

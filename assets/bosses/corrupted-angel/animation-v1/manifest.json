@@ -1,0 +1,91 @@
+{
+  "cell": 320,
+  "columns": 3,
+  "rows": 2,
+  "actions": {
+    "grace-hover": {
+      "phase": 1,
+      "label": "Levitação",
+      "durations": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ],
+      "src": "grace-hover.png",
+      "frames": 6
+    },
+    "grace-command": {
+      "phase": 1,
+      "label": "Comando da espada",
+      "durations": [
+        0.38,
+        0.32,
+        0.4,
+        0.12,
+        0.24,
+        0.4
+      ],
+      "src": "grace-command.png",
+      "frames": 6
+    },
+    "sovereign-combo": {
+      "phase": 2,
+      "label": "Escudo e espada",
+      "durations": [
+        0.35,
+        0.3,
+        0.15,
+        0.35,
+        0.14,
+        0.48
+      ],
+      "src": "sovereign-combo.png",
+      "frames": 6
+    },
+    "sovereign-dive": {
+      "phase": 2,
+      "label": "Expurgo Celestial",
+      "durations": [
+        0.45,
+        0.35,
+        0.9,
+        0.22,
+        0.35,
+        0.65
+      ],
+      "src": "sovereign-dive.png",
+      "frames": 6
+    },
+    "berserk-run": {
+      "phase": 3,
+      "label": "Corrida bestial",
+      "durations": [
+        0.12,
+        0.1,
+        0.1,
+        0.1,
+        0.12,
+        0.12
+      ],
+      "src": "berserk-run.png",
+      "frames": 6
+    },
+    "berserk-maul": {
+      "phase": 3,
+      "label": "Garras e mordida",
+      "durations": [
+        0.3,
+        0.24,
+        0.13,
+        0.23,
+        0.16,
+        0.42
+      ],
+      "src": "berserk-maul.png",
+      "frames": 6
+    }
+  }
+}

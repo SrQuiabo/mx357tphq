@@ -1,0 +1,60 @@
+{
+  "version": "1.0.0",
+  "background": "true RGBA after connected chroma-key extraction from #00FF00",
+  "parts": {
+    "head": {
+      "file": "process-assassin-head-rgba-v1.png",
+      "source_bbox": [
+        97,
+        334,
+        500,
+        701
+      ],
+      "size": [
+        403,
+        367
+      ]
+    },
+    "segment": {
+      "file": "process-assassin-segment-rgba-v1.png",
+      "source_bbox": [
+        97,
+        407,
+        425,
+        676
+      ],
+      "size": [
+        328,
+        269
+      ]
+    },
+    "tail": {
+      "file": "process-assassin-tail-rgba-v1.png",
+      "source_bbox": [
+        10,
+        408,
+        420,
+        614
+      ],
+      "size": [
+        410,
+        206
+      ]
+    },
+    "segment_folded": {
+      "file": "process-assassin-segment-folded-rgba-v1.png",
+      "source_bbox": [
+        236,
+        120,
+        1179,
+        975
+      ],
+      "size": [
+        943,
+        855
+      ],
+      "pose": "legs folded inward for recovery step"
+    }
+  },
+  "orientation": "head faces local-left; tail points local-right"
+}

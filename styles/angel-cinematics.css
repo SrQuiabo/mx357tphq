@@ -1,0 +1,6 @@
+/* Let the scene breathe; the pause menu remains available with Esc. */
+#wrap.angel-cinematic > .hud,
+#wrap.angel-cinematic > .inventory,
+#wrap.angel-cinematic > .key,
+#wrap.angel-cinematic > .hint,
+#wrap.angel-cinematic > button { visibility: hidden; pointer-events: none; }

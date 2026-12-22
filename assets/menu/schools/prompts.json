@@ -1,0 +1,48 @@
+{
+  "tool": "image_gen (built-in)",
+  "direction": "Cyberpunk misturado com fantasia, conforme orientação do usuário.",
+  "initial": [
+    {
+      "id": "tecnomante",
+      "prompt": "Use case: stylized-concept. Create a finished 16:9 landscape background illustration for the school selection carousel in Himiko, a cyber-gothic pixel-art action game. Detailed premium pixel art with crisp deliberate pixel clusters, dark atmospheric architecture, luminous accents, dramatic perspective, coherent dark purple/black base. Environment only, no characters, no words, no letters, no numbers, no UI, no logos. This is an actual game art asset, not a screenshot or mockup. Put the strongest visual motif in the upper central half, keep the lower third dark and quiet for UI overlays. School: Arcane Technomancer. An arcane computer cathedral containing a suspended violet energy core, branching lightning linking levitating data crystals, glowing circuit runes without actual text. Dominant amethyst violet with electric lilac."
+    },
+    {
+      "id": "vanguarda",
+      "prompt": "Use case: stylized-concept. Create a finished 16:9 landscape background illustration for the school selection carousel in Himiko, a cyber-gothic pixel-art action game. Detailed premium pixel art with crisp deliberate pixel clusters, dark atmospheric architecture, luminous accents, dramatic perspective, coherent dark purple/black base. Environment only, no characters, no words, no letters, no numbers, no UI, no logos. This is an actual game art asset, not a screenshot or mockup. Put the strongest visual motif in the upper central half, keep the lower third dark and quiet for UI overlays. School: Chrome Vanguard. A massive armored chrome gate in a cyber-industrial forge, crossed energy blades integrated into its architecture, glowing molten channels and sparks. Dominant ember orange and polished dark steel."
+    },
+    {
+      "id": "novica",
+      "prompt": "Use case: stylized-concept. Create a finished 16:9 landscape background illustration for the school selection carousel in Himiko, a cyber-gothic pixel-art action game. Detailed premium pixel art with crisp deliberate pixel clusters, dark atmospheric architecture, luminous accents, dramatic perspective, coherent dark purple/black base. Environment only, no characters, no words, no letters, no numbers, no UI, no logos. This is an actual game art asset, not a screenshot or mockup. Put the strongest visual motif in the upper central half, keep the lower third dark and quiet for UI overlays. School: Network Novice. A serene futuristic sanctuary with luminous protective rings and an angelic geometric stained-glass vault, cascading strands of data-light, quiet altar. Dominant ice cyan and pale warm gold."
+    },
+    {
+      "id": "infiltradora",
+      "prompt": "Use case: stylized-concept. Create a finished 16:9 landscape background illustration for the school selection carousel in Himiko, a cyber-gothic pixel-art action game. Detailed premium pixel art with crisp deliberate pixel clusters, dark atmospheric architecture, luminous accents, dramatic perspective, coherent dark purple/black base. Environment only, no characters, no words, no letters, no numbers, no UI, no logos. This is an actual game art asset, not a screenshot or mockup. Put the strongest visual motif in the upper central half, keep the lower third dark and quiet for UI overlays. School: Ghost Infiltrator. A moonlit cyber-gothic rooftop passage with three spectral trails streaking between shadowed arches, luminous portals and drifting translucent geometric echoes. Dominant lavender and deep midnight blue; stealth and motion."
+    },
+    {
+      "id": "atiradora",
+      "prompt": "Use case: stylized-concept. Create a finished 16:9 landscape background illustration for the school selection carousel in Himiko, a cyber-gothic pixel-art action game. Detailed premium pixel art with crisp deliberate pixel clusters, dark atmospheric architecture, luminous accents, dramatic perspective, coherent dark purple/black base. Environment only, no characters, no words, no letters, no numbers, no UI, no logos. This is an actual game art asset, not a screenshot or mockup. Put the strongest visual motif in the upper central half, keep the lower third dark and quiet for UI overlays. School: Pulse Sharpshooter. A high orbital observatory above a futuristic city, precision telescope-like satellite cannon silhouetted under concentric targeting rings of light, distant horizon and aligned golden beams. Dominant champagne gold and dark bronze."
+    }
+  ],
+  "refinement": [
+    {
+      "id": "tecnomante",
+      "prompt": "Edit this game background to visibly balance CYBERPUNK TECHNOLOGY and DARK FANTASY equally. Preserve the landscape composition, pixel-art aesthetic and core school motif, but replace roughly half of the medieval surfaces with futuristic cyberpunk infrastructure. Keep fantasy arches and magical energy. Strong readable technology silhouettes, clean deliberate pixel clusters. Environment only, no text, letters, numbers, UI, watermarks or real people. Maintain 16:9 and a dark lower third. Motif: violet arcane data core. Palette: violet and cyan. Put dense futuristic server racks with bright cyan status LEDs between the gothic pillars, circuit board channels feeding the crystal, holographic geometric spells generated by visible projectors."
+    },
+    {
+      "id": "vanguarda",
+      "prompt": "Edit this game background to visibly balance CYBERPUNK TECHNOLOGY and DARK FANTASY equally. Preserve the landscape composition, pixel-art aesthetic and core school motif, but replace roughly half of the medieval surfaces with futuristic cyberpunk infrastructure. Keep fantasy arches and magical energy. Strong readable technology silhouettes, clean deliberate pixel clusters. Environment only, no text, letters, numbers, UI, watermarks or real people. Maintain 16:9 and a dark lower third. Motif: chrome energy-blade gate. Palette: orange and cyan. Turn the knight statues into clearly robotic chrome armored sentinels with luminous visors, plate the central gate in industrial alloy, add robotic forge arms and neon orange circuit channels."
+    },
+    {
+      "id": "novica",
+      "prompt": "Edit this game background to visibly balance CYBERPUNK TECHNOLOGY and DARK FANTASY equally. Preserve the landscape composition, pixel-art aesthetic and core school motif, but replace roughly half of the medieval surfaces with futuristic cyberpunk infrastructure. Keep fantasy arches and magical energy. Strong readable technology silhouettes, clean deliberate pixel clusters. Environment only, no text, letters, numbers, UI, watermarks or real people. Maintain 16:9 and a dark lower third. Motif: network sanctuary. Palette: cyan and warm gold. Make the stained glass a holographic protective network projected by an advanced central machine, integrate racks of servers, fiber-optic cables and cyan neon strips into the cathedral columns."
+    },
+    {
+      "id": "infiltradora",
+      "prompt": "Edit this game background to visibly balance CYBERPUNK TECHNOLOGY and DARK FANTASY equally. Preserve the landscape composition, pixel-art aesthetic and core school motif, but replace roughly half of the medieval surfaces with futuristic cyberpunk infrastructure. Keep fantasy arches and magical energy. Strong readable technology silhouettes, clean deliberate pixel clusters. Environment only, no text, letters, numbers, UI, watermarks or real people. Maintain 16:9 and a dark lower third. Motif: spectral rooftop passage. Palette: lavender and electric cyan. Add cyberpunk city megatowers with neon window strips, thick fiber-optic cables and vents, hovering holographic no-text panels, metallic augmented portal machinery. Preserve the spectral trails."
+    },
+    {
+      "id": "atiradora",
+      "prompt": "Edit this game background to visibly balance CYBERPUNK TECHNOLOGY and DARK FANTASY equally. Preserve the landscape composition, pixel-art aesthetic and core school motif, but replace roughly half of the medieval surfaces with futuristic cyberpunk infrastructure. Keep fantasy arches and magical energy. Strong readable technology silhouettes, clean deliberate pixel clusters. Environment only, no text, letters, numbers, UI, watermarks or real people. Maintain 16:9 and a dark lower third. Motif: orbital pulse observatory. Palette: gold and cyan. Make the telescope/cannon visibly advanced electromagnetic technology with segmented metal coils, cyan energy conduits and floating holographic targeting rings. The city below must be cyberpunk skyscrapers with neon lighting and elevated transit."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+.class-resource-bar {
+  border-color: var(--class-resource-color, #b58aff);
+  background: #110d1d;
+  transition: opacity .16s ease;
+}
+
+.class-resource {
+  width: 0;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--class-resource-color, #b58aff) 56%, #111), var(--class-resource-color, #b58aff));
+  box-shadow: 0 0 9px var(--class-resource-color, #b58aff);
+  transition: width .09s linear;
+}
+
+#classresourcetext {
+  color: var(--class-resource-color, #b58aff);
+  transition: opacity .16s ease;
+}
+
+#classresourcewrap.resource-ready {
+  animation: class-resource-ready .72s steps(2, end) infinite;
+}
+
+@keyframes class-resource-ready {
+  50% { border-color: #fff; filter: brightness(1.45); }
+}

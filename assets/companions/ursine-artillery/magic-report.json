@@ -1,0 +1,184 @@
+{
+  "version": "ursine-artillery-1.1.0",
+  "state": "magic",
+  "output": "assets/companions/ursine-artillery/ursine_mecha_magic.png",
+  "width": 2304,
+  "height": 960,
+  "cols": 4,
+  "rows": 2,
+  "frames": 8,
+  "cellW": 576,
+  "cellH": 480,
+  "density": 4,
+  "pivotX": 288,
+  "pivotY": 432,
+  "anchor": "ground",
+  "scale": 0.8533333333333334,
+  "scales": null,
+  "hasAlpha": true,
+  "alphaMin": 0,
+  "alphaMax": 255,
+  "removedBackgroundPixels": 0,
+  "framesReport": [
+    {
+      "index": 0,
+      "sourceBounds": {
+        "minX": 72,
+        "minY": 103,
+        "maxX": 376,
+        "maxY": 511,
+        "width": 305,
+        "height": 409,
+        "pixels": 76973
+      },
+      "width": 260,
+      "height": 349,
+      "left": 155,
+      "top": 83,
+      "rightMargin": 161,
+      "bottomMargin": 48,
+      "anchorOutput": 288.40983606557376,
+      "anchorDrift": 0.4098360655737565
+    },
+    {
+      "index": 1,
+      "sourceBounds": {
+        "minX": 25,
+        "minY": 103,
+        "maxX": 329,
+        "maxY": 481,
+        "width": 305,
+        "height": 379,
+        "pixels": 77135
+      },
+      "width": 260,
+      "height": 323,
+      "left": 149,
+      "top": 109,
+      "rightMargin": 167,
+      "bottomMargin": 48,
+      "anchorOutput": 287.5245901639344,
+      "anchorDrift": -0.4754098360655803
+    },
+    {
+      "index": 2,
+      "sourceBounds": {
+        "minX": 1,
+        "minY": 103,
+        "maxX": 318,
+        "maxY": 481,
+        "width": 318,
+        "height": 379,
+        "pixels": 80985
+      },
+      "width": 271,
+      "height": 323,
+      "left": 144,
+      "top": 109,
+      "rightMargin": 161,
+      "bottomMargin": 48,
+      "anchorOutput": 288.02201257861634,
+      "anchorDrift": 0.02201257861634076
+    },
+    {
+      "index": 3,
+      "sourceBounds": {
+        "minX": 3,
+        "minY": 96,
+        "maxX": 307,
+        "maxY": 481,
+        "width": 305,
+        "height": 386,
+        "pixels": 76316
+      },
+      "width": 260,
+      "height": 329,
+      "left": 155,
+      "top": 103,
+      "rightMargin": 161,
+      "bottomMargin": 48,
+      "anchorOutput": 287.55737704918033,
+      "anchorDrift": -0.4426229508196684
+    },
+    {
+      "index": 4,
+      "sourceBounds": {
+        "minX": 40,
+        "minY": 0,
+        "maxX": 374,
+        "maxY": 433,
+        "width": 335,
+        "height": 434,
+        "pixels": 89283
+      },
+      "width": 286,
+      "height": 370,
+      "left": 147,
+      "top": 62,
+      "rightMargin": 143,
+      "bottomMargin": 48,
+      "anchorOutput": 288.29253731343283,
+      "anchorDrift": 0.29253731343283107
+    },
+    {
+      "index": 5,
+      "sourceBounds": {
+        "minX": 45,
+        "minY": 42,
+        "maxX": 347,
+        "maxY": 433,
+        "width": 303,
+        "height": 392,
+        "pixels": 74833
+      },
+      "width": 259,
+      "height": 335,
+      "left": 162,
+      "top": 97,
+      "rightMargin": 155,
+      "bottomMargin": 48,
+      "anchorOutput": 288.0808580858086,
+      "anchorDrift": 0.08085808580858611
+    },
+    {
+      "index": 6,
+      "sourceBounds": {
+        "minX": 8,
+        "minY": 51,
+        "maxX": 319,
+        "maxY": 433,
+        "width": 312,
+        "height": 383,
+        "pixels": 77832
+      },
+      "width": 266,
+      "height": 327,
+      "left": 144,
+      "top": 105,
+      "rightMargin": 166,
+      "bottomMargin": 48,
+      "anchorOutput": 288.0833333333333,
+      "anchorDrift": 0.08333333333331439
+    },
+    {
+      "index": 7,
+      "sourceBounds": {
+        "minX": 15,
+        "minY": 59,
+        "maxX": 320,
+        "maxY": 433,
+        "width": 306,
+        "height": 375,
+        "pixels": 75740
+      },
+      "width": 261,
+      "height": 320,
+      "left": 149,
+      "top": 112,
+      "rightMargin": 166,
+      "bottomMargin": 48,
+      "anchorOutput": 288.02941176470586,
+      "anchorDrift": 0.029411764705855603
+    }
+  ]
+}

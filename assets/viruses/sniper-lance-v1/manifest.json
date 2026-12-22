@@ -1,0 +1,775 @@
+{
+  "canvas": [
+    512,
+    512
+  ],
+  "version": 2,
+  "pivot": [
+    270,
+    270
+  ],
+  "ground_y": 420,
+  "scale": 1.1,
+  "animations": {
+    "shoot": {
+      "atlas": "shoot.png",
+      "frames": [
+        {
+          "source_bbox": [
+            18,
+            153,
+            355,
+            463
+          ],
+          "lens": [
+            155,
+            293
+          ],
+          "source_ground": 462,
+          "origin": [
+            85,
+            80
+          ],
+          "content_bbox": [
+            85,
+            80,
+            456,
+            421
+          ]
+        },
+        {
+          "source_bbox": [
+            371,
+            185,
+            711,
+            462
+          ],
+          "lens": [
+            485,
+            315
+          ],
+          "source_ground": 462,
+          "origin": [
+            111,
+            115
+          ],
+          "content_bbox": [
+            111,
+            115,
+            485,
+            420
+          ]
+        },
+        {
+          "source_bbox": [
+            703,
+            169,
+            1041,
+            459
+          ],
+          "lens": [
+            829,
+            307
+          ],
+          "source_ground": 460,
+          "origin": [
+            97,
+            100
+          ],
+          "content_bbox": [
+            97,
+            100,
+            469,
+            419
+          ]
+        },
+        {
+          "source_bbox": [
+            1068,
+            161,
+            1375,
+            468
+          ],
+          "lens": [
+            1163,
+            306
+          ],
+          "source_ground": 466,
+          "origin": [
+            132,
+            84
+          ],
+          "content_bbox": [
+            132,
+            84,
+            470,
+            422
+          ]
+        },
+        {
+          "source_bbox": [
+            67,
+            640,
+            323,
+            912
+          ],
+          "lens": [
+            145,
+            762
+          ],
+          "source_ground": 910,
+          "origin": [
+            150,
+            123
+          ],
+          "content_bbox": [
+            150,
+            123,
+            432,
+            422
+          ]
+        },
+        {
+          "source_bbox": [
+            351,
+            629,
+            696,
+            922
+          ],
+          "lens": [
+            478,
+            780
+          ],
+          "source_ground": 920,
+          "origin": [
+            96,
+            100
+          ],
+          "content_bbox": [
+            96,
+            100,
+            476,
+            422
+          ]
+        },
+        {
+          "source_bbox": [
+            689,
+            623,
+            1029,
+            927
+          ],
+          "lens": [
+            823,
+            763
+          ],
+          "source_ground": 925,
+          "origin": [
+            89,
+            88
+          ],
+          "content_bbox": [
+            89,
+            88,
+            463,
+            422
+          ]
+        },
+        {
+          "source_bbox": [
+            1030,
+            624,
+            1371,
+            927
+          ],
+          "lens": [
+            1164,
+            763
+          ],
+          "source_ground": 925,
+          "origin": [
+            89,
+            89
+          ],
+          "content_bbox": [
+            89,
+            89,
+            464,
+            422
+          ]
+        }
+      ],
+      "frame_count": 8,
+      "durations_ms": [
+        240,
+        200,
+        650,
+        45,
+        75,
+        95,
+        105,
+        140
+      ]
+    },
+    "walk": {
+      "atlas": "walk.png",
+      "frames": [
+        {
+          "source_bbox": [
+            30,
+            177,
+            365,
+            466
+          ],
+          "lens": [
+            155,
+            307
+          ],
+          "source_ground": 465,
+          "origin": [
+            98,
+            103
+          ],
+          "content_bbox": [
+            98,
+            103,
+            467,
+            421
+          ]
+        },
+        {
+          "source_bbox": [
+            364,
+            177,
+            703,
+            470
+          ],
+          "lens": [
+            485,
+            307
+          ],
+          "source_ground": 470,
+          "origin": [
+            103,
+            98
+          ],
+          "content_bbox": [
+            103,
+            98,
+            476,
+            420
+          ]
+        },
+        {
+          "source_bbox": [
+            701,
+            177,
+            1015,
+            467
+          ],
+          "lens": [
+            817,
+            307
+          ],
+          "source_ground": 468,
+          "origin": [
+            108,
+            100
+          ],
+          "content_bbox": [
+            108,
+            100,
+            453,
+            419
+          ]
+        },
+        {
+          "source_bbox": [
+            1026,
+            176,
+            1362,
+            464
+          ],
+          "lens": [
+            1148,
+            307
+          ],
+          "source_ground": 465,
+          "origin": [
+            102,
+            102
+          ],
+          "content_bbox": [
+            102,
+            102,
+            472,
+            419
+          ]
+        },
+        {
+          "source_bbox": [
+            23,
+            628,
+            361,
+            911
+          ],
+          "lens": [
+            145,
+            753
+          ],
+          "source_ground": 912,
+          "origin": [
+            102,
+            108
+          ],
+          "content_bbox": [
+            102,
+            108,
+            474,
+            419
+          ]
+        },
+        {
+          "source_bbox": [
+            357,
+            628,
+            684,
+            912
+          ],
+          "lens": [
+            475,
+            759
+          ],
+          "source_ground": 912,
+          "origin": [
+            106,
+            108
+          ],
+          "content_bbox": [
+            106,
+            108,
+            466,
+            420
+          ]
+        },
+        {
+          "source_bbox": [
+            688,
+            628,
+            1000,
+            888
+          ],
+          "lens": [
+            806,
+            756
+          ],
+          "source_ground": 911,
+          "origin": [
+            106,
+            109
+          ],
+          "content_bbox": [
+            106,
+            109,
+            449,
+            395
+          ]
+        },
+        {
+          "source_bbox": [
+            1016,
+            628,
+            1354,
+            912
+          ],
+          "lens": [
+            1138,
+            758
+          ],
+          "source_ground": 910,
+          "origin": [
+            102,
+            110
+          ],
+          "content_bbox": [
+            102,
+            110,
+            474,
+            422
+          ]
+        }
+      ],
+      "frame_count": 8,
+      "durations_ms": [
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65
+      ]
+    },
+    "hurt": {
+      "atlas": "hurt.png",
+      "frame_count": 4,
+      "durations_ms": [
+        55,
+        70,
+        80,
+        95
+      ],
+      "scale": 0.61,
+      "frames": [
+        {
+          "source_cell": [
+            0,
+            0,
+            627,
+            627
+          ],
+          "origin": [
+            94,
+            79
+          ],
+          "content_bbox": [
+            94,
+            79,
+            459,
+            420
+          ]
+        },
+        {
+          "source_cell": [
+            627,
+            0,
+            627,
+            627
+          ],
+          "origin": [
+            98,
+            122
+          ],
+          "content_bbox": [
+            98,
+            122,
+            467,
+            420
+          ]
+        },
+        {
+          "source_cell": [
+            0,
+            627,
+            627,
+            627
+          ],
+          "origin": [
+            96,
+            77
+          ],
+          "content_bbox": [
+            96,
+            77,
+            466,
+            420
+          ]
+        },
+        {
+          "source_cell": [
+            627,
+            627,
+            627,
+            627
+          ],
+          "origin": [
+            93,
+            76
+          ],
+          "content_bbox": [
+            85,
+            80,
+            456,
+            421
+          ]
+        }
+      ]
+    },
+    "death": {
+      "atlas": "death.png",
+      "frame_count": 8,
+      "durations_ms": [
+        65,
+        90,
+        120,
+        140,
+        150,
+        180,
+        220,
+        320
+      ],
+      "scale": 1.1,
+      "frames": [
+        {
+          "source_cell": [
+            0,
+            0,
+            384,
+            512
+          ],
+          "origin": [
+            90,
+            89
+          ],
+          "content_bbox": [
+            85,
+            80,
+            456,
+            421
+          ]
+        },
+        {
+          "source_cell": [
+            384,
+            0,
+            384,
+            512
+          ],
+          "origin": [
+            84,
+            123
+          ],
+          "content_bbox": [
+            84,
+            123,
+            450,
+            420
+          ]
+        },
+        {
+          "source_cell": [
+            768,
+            0,
+            384,
+            512
+          ],
+          "origin": [
+            72,
+            180
+          ],
+          "content_bbox": [
+            72,
+            180,
+            453,
+            421
+          ]
+        },
+        {
+          "source_cell": [
+            1152,
+            0,
+            384,
+            512
+          ],
+          "origin": [
+            70,
+            242
+          ],
+          "content_bbox": [
+            70,
+            242,
+            463,
+            421
+          ]
+        },
+        {
+          "source_cell": [
+            0,
+            512,
+            384,
+            512
+          ],
+          "origin": [
+            73,
+            251
+          ],
+          "content_bbox": [
+            73,
+            251,
+            467,
+            420
+          ]
+        },
+        {
+          "source_cell": [
+            384,
+            512,
+            384,
+            512
+          ],
+          "origin": [
+            72,
+            253
+          ],
+          "content_bbox": [
+            72,
+            253,
+            466,
+            421
+          ]
+        },
+        {
+          "source_cell": [
+            768,
+            512,
+            384,
+            512
+          ],
+          "origin": [
+            72,
+            253
+          ],
+          "content_bbox": [
+            72,
+            253,
+            465,
+            421
+          ]
+        },
+        {
+          "source_cell": [
+            1152,
+            512,
+            384,
+            512
+          ],
+          "origin": [
+            70,
+            253
+          ],
+          "content_bbox": [
+            70,
+            253,
+            464,
+            421
+          ]
+        }
+      ]
+    },
+    "teleport": {
+      "atlas": "teleport.png",
+      "frame_count": 8,
+      "durations_ms": [
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35
+      ],
+      "preview": "slow review, runtime 280ms",
+      "scale": 0.96,
+      "frames": [
+        {
+          "origin": [
+            92,
+            -3
+          ],
+          "content_bbox": [
+            85,
+            80,
+            456,
+            421
+          ]
+        },
+        {
+          "origin": [
+            102,
+            -7
+          ],
+          "content_bbox": [
+            104,
+            71,
+            457,
+            425
+          ]
+        },
+        {
+          "origin": [
+            104,
+            -8
+          ],
+          "content_bbox": [
+            104,
+            66,
+            454,
+            423
+          ]
+        },
+        {
+          "origin": [
+            94,
+            -14
+          ],
+          "content_bbox": [
+            94,
+            70,
+            439,
+            423
+          ]
+        },
+        {
+          "origin": [
+            102,
+            19
+          ],
+          "content_bbox": [
+            107,
+            65,
+            463,
+            425
+          ]
+        },
+        {
+          "origin": [
+            105,
+            19
+          ],
+          "content_bbox": [
+            107,
+            60,
+            466,
+            424
+          ]
+        },
+        {
+          "origin": [
+            105,
+            19
+          ],
+          "content_bbox": [
+            105,
+            64,
+            474,
+            422
+          ]
+        },
+        {
+          "origin": [
+            98,
+            19
+          ],
+          "content_bbox": [
+            85,
+            80,
+            456,
+            421
+          ]
+        }
+      ]
+    }
+  }
+}

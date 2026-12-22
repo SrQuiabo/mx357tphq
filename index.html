@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Himiko: Last Stand</title>
+
+  <link rel="stylesheet" href="styles/game.css?v=4.5.0-class-playtest">
+  <link rel="stylesheet" href="styles/cards-v2.css?v=2.0.0-arcane-protocol">
+  <link rel="stylesheet" href="styles/meta-progression.css?v=2.0.0-poses">
+  <link rel="stylesheet" href="styles/fullscreen.css?v=1.1.0-scalable-footer">
+  <link rel="stylesheet" href="styles/full-hd.css?v=1.1.0-ui-layout">
+  <link rel="stylesheet" href="styles/art-direction.css?v=20261009-hydra-v3">
+  <link rel="stylesheet" href="styles/hydra-editor.css?v=20261009-layout">
+  <link rel="stylesheet" href="styles/opening-sequence.css?v=1.0.0">
+  <link rel="stylesheet" href="styles/training-field.css?v=1.3.0-controls">
+  <link rel="stylesheet" href="styles/menu-readability.css?v=2.1.0-reward-preview">
+  <link rel="stylesheet" href="styles/class-resources.css?v=1.0.0">
+  <link rel="stylesheet" href="styles/glitch-presentation.css?v=1.2.0-clean-crt">
+  <link rel="stylesheet" href="styles/dialogue-terminal.css?v=1.1.0-readable-dialogue">
+  <link rel="stylesheet" href="styles/dialogue-drama.css?v=1.1.0-readable-status">
+  <link rel="stylesheet" href="styles/trojan-download.css?v=1.0.0-hidden-payload">
+  <link rel="stylesheet" href="styles/angel-cinematics.css?v=1">
+  <link rel="stylesheet" href="styles/angel-pact.css?v=1">
+  <link rel="stylesheet" href="styles/gamepad.css?v=20261004-gamepad">
+</head>
+<body>
+  <div id="app">
+    <div id="wrap">
+      <canvas id="game" width="1920" height="1080"></canvas>
+      <div class="hud">
+        <div class="hud-vitals">
+          <div class="hud-name">HIMIKO <span id="phase">FASE 1</span></div>
+          <div class="bar"><div id="hpbar" class="fill"></div></div>
+          <span id="hp">60 / 60</span>
+          <div class="bar"><div id="mana" class="fill mana"></div></div>
+          <span id="manat">MANA 100 / 100</span>
+          <div class="bar stamina-bar"><div id="stamina" class="fill stamina"></div></div>
+          <span id="staminatext">DASH 2 / 2</span>
+          <div id="classresourcewrap" class="bar class-resource-bar"><div id="classresource" class="fill class-resource"></div></div>
+          <span id="classresourcetext">RECURSO DE CLASSE</span>
+        </div>
+        <div class="right">
+          <span id="objective">OBJETIVO</span><br>
+          <span id="enemy">INIMIGOS 0</span><br>
+          <span id="stats">DMG 10 · TIROS 1 · CONTATO 8</span><br>
+          <span id="resources">FRAGMENTOS 0 · RERROLAR 0 · NOVA [1/Q]</span>
+          <div id="trojanDownload" class="trojan-download" hidden aria-label="Download oculto em andamento">
+            <span>ARQUIVO OCULTO</span><div><i></i></div><b>0%</b>
+          </div>
+        </div>
+      </div>
+      <div class="key"></div>
+      <div id="inventory" class="inventory"></div>
+      <div class="hint"></div>
+      <div id="overlay" class="screen"></div>
+      <div id="dialogue" class="dialogue-layer" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <!--
+    Ordem de inicialização (clássica, sem bundler). Não mova módulos por
+    conveniência: valide qualquer alteração com npm run health e npm test.
+    O mapa de dependências está em docs/ARCHITECTURE.md.
+  -->
+
+  <!-- Fundação da run e desenho base -->
+  <script src="src/game-data.js?v=2.4.0-overload"></script>
+  <script src="src/balance-config.js?v=20261006-ten-phase-cycles"></script>
+  <script src="src/runtime.js?v=20261006-ten-phase-cycles"></script>
+  <script src="src/rendering/full-hd.js?v=20261009-hydra-camera"></script>
+  <script src="src/movement.js"></script>
+  <script src="src/combat/core.js?v=20261004-gamepad"></script>
+  <script src="src/rendering.js?v=20261013-hydra-shot-render-pass"></script>
+  <script src="src/objectives.js"></script>
+  <script src="src/bonus-foundation.js?v=20261006-ten-phase-cycles"></script>
+
+  <!-- Cartas, progressão e regras centrais -->
+  <script src="src/cards/control-cards.js?v=1.3.0-card-power-rework"></script>
+  <script src="src/cards/awakenings-and-secrets.js?v=1.1.1-siphon-awake"></script>
+  <script src="src/dev-tools.js"></script>
+  <script src="src/combat/cycle-progression.js?v=20261006-ten-phase-cycles"></script>
+  <script src="src/magic/base-schools.js?v=20261006-ten-phase-cycles"></script>
+  <script src="src/phase-economy.js?v=20261004-gamepad"></script>
+  <script src="src/companions/seraph-progression.js?v=20260924-bonus-cleanup"></script>
+  <script src="src/cards/unique-awakenings.js?v=1.4.0-arcane-protocols"></script>
+  <script src="src/cards/special-cards.js?v=1.3.0-weighted-specials"></script>
+
+  <!-- Encontros, inimigos e cenário -->
+  <script src="src/combat/boss-scaling.js?v=3.0.0-phase-reference"></script>
+  <script src="src/combat/damage-numbers.js?v=1.2.0-virus-green"></script>
+  <script src="src/rendering/virus-designs.js"></script>
+  <script src="src/combat/early-curve.js?v=20261006-ten-phase-cycles"></script>
+  <script src="src/rendering/virus-atlases.js?v=20261007-materialization"></script>
+  <script src="src/combat/piercing.js?v=1.0.1-no-hit-heal"></script>
+  <script src="src/companions/mecha-rendering.js?v=20260924-bonus-cleanup"></script>
+  <script src="src/combat/encounters.js?v=20261006-ten-phase-cycles"></script>
+  <script src="src/rendering/sniper-art.js"></script>
+  <script src="src/rendering/advanced-virus-art.js?v=1.1.2-shifting-passage"></script>
+  <script src="src/rendering/generated-virus-sprites.js?v=1.0.0"></script>
+  <script src="src/rendering/vfx-assets.js?v=1.2.0-glitch-anomaly-sheets"></script>
+  <script src="src/magic/empowered-schools.js?v=20261004-gamepad"></script>
+  <script src="src/rendering/room-scene.js?v=20261010-hydra-transition"></script>
+  <script src="src/combat/tactical-combat.js?v=20261013-hydra-projectile-clash"></script>
+  <script src="src/combat/spawn-and-ai.js?v=20261007-spaced-entry"></script>
+  <script src="src/combat/navigation.js?v=2.0.0"></script>
+  <script src="src/dev-tools-extended.js?v=20261009-hydra-editor"></script>
+  <script src="src/combat/fire-rate.js?v=20260928-class-balance"></script>
+  <script src="src/magic/school-identity.js?v=20261004-gamepad"></script>
+  <script src="src/companions/drone-schools.js?v=20260924-bonus-cleanup"></script>
+  <script src="src/combat/endless-director.js?v=20261006-ten-phase-cycles"></script>
+  <script src="src/cards/fate-and-tramas.js?v=1.3.0-quick-rewards"></script>
+  <script src="src/combat/targeting.js?v=1.0.0-companion-safe"></script>
+  <script src="src/combat/boss-pantheon.js?v=20261007-floor-summons"></script>
+  <script src="src/combat/balance-guardrails.js?v=20261006-ten-phase-cycles"></script>
+
+  <!-- Áudio, fase bônus e progressão permanente -->
+  <script src="src/audio.js?v=20261004-gamepad"></script>
+  <script src="src/fullscreen.js?v=20261004-gamepad"></script>
+  <script src="src/bonus-phase.js?v=20261004-gamepad"></script>
+  <script src="src/rendering/camera-system.js?v=20261010-hydra-drama-v2"></script>
+  <script src="src/feedback-ui.js?v=20261013-hydra-laser-layer"></script>
+  <script src="src/rendering/bonus-slimes.js?v=2.0.0-digital-gel"></script>
+  <script src="src/rendering/rootkit-bee-data.js?v=20261010-challenge-transition"></script>
+  <script src="src/rendering/rootkit-bee-models.js?v=20261009-bee-game"></script>
+  <script src="src/combat/rootkit-bee-battle.js?v=20261009-bee-game"></script>
+  <script src="src/combat/rootkit-battle.js?v=20261009-bee-game"></script>
+  <script src="src/rendering/rootkit-rig.js?v=20261008-rootkit-cocoon-storm"></script>
+  <script src="src/rendering/rootkit-animation.js?v=20261008-rootkit-cocoon-editor"></script>
+  <script src="src/rendering/rootkit-bee-animation.js?v=20261010-challenge-transition"></script>
+  <script src="src/combat/boss-presentation.js?v=1.0.3-kraken-polish"></script>
+  <script src="src/combat/hydra-clips.js?v=20261009-hydra-v3"></script>
+  <script src="src/combat/hydra-model.js?v=20261013-hydra-head-turn-shots"></script>
+  <script src="src/combat/hydra-battle.js?v=20261013-hydra-head-turn-shots"></script>
+  <script src="src/rendering/hydra-animation.js?v=20261013-hydra-head-turn-shots"></script>
+  <script src="src/rendering/hydra-editor.js?v=20261010-project-layout"></script>
+  <script src="src/audio-score.js?v=20261006-ten-phase-cycles"></script>
+  <script src="src/rendering/himiko-neon-art-data.js?v=6.0.0"></script>
+  <script src="src/rendering/himiko-skins.js?v=8.1.0-weapon-anchors"></script>
+  <script src="src/rendering/menu-portrait-data.js?v=2.3.0-bust-curves"></script>
+  <script src="src/rendering/menu-environment.js?v=1.0.0-redrawn"></script>
+  <script src="src/rendering/menu-portrait.js?v=3.2.1-file-menu"></script>
+  <script src="src/meta-progression.js?v=20261006-ten-phase-cycles"></script>
+  <script src="src/magic/classes.js?v=1.2.0-glitch-awakenings"></script>
+  <script src="src/magic/class-archetypes.js?v=20260928-class-balance"></script>
+  <script src="src/magic/class-mastery.js?v=1.0.0-three-milestones"></script>
+  <script src="src/magic/class-resources.js?v=1.3.0-feedback-signals"></script>
+  <script src="src/magic/class-synergies.js?v=1.0.0-signature-card-protocols"></script>
+  <script src="src/organic-discovery.js?v=20261007-rootkit-invocation"></script>
+  <script src="src/combat/advanced-virus-classes.js?v=20261006-ten-phase-cycles"></script>
+  <script src="src/combat/enemy-projectile-piercing.js?v=20261006-ten-phase-cycles"></script>
+  <script src="src/playtest-metrics.js?v=20261006-ten-phase-cycles"></script>
+
+  <!-- Personagem, companheiros e interface de cartas -->
+  <script src="src/rendering/himiko-animation.js"></script>
+  <script src="src/rendering/himiko-neon-motion.js?v=1.3.0-weapon-front"></script>
+  <script src="src/rendering/himiko-animation-v3.js?v=6.2.0-original-art"></script>
+  <script src="src/rendering/himiko-neon-easter.js?v=1.0.0"></script>
+  <script src="src/companions/azarath-cat.js?v=2.5.1-platform-arena"></script>
+  <script src="src/companions/himiko-shadow.js?v=1.3.1-neon-run"></script>
+  <script src="src/cards/card-visual-effects.js?v=1.5.0-arcane-protocols"></script>
+  <script src="src/cards/lunar-shield.js?v=2.3.0-discrete-per-copy"></script>
+  <script src="src/cards/arcane-protocols.js?v=1.4.1-precise-lightning"></script>
+  <script src="src/cards/card-presentation.js?v=20260928-class-balance"></script>
+  <script src="src/bonus-card-theft.js?v=1.3.0-temporary-card-heist"></script>
+  <script src="src/sound-design.js?v=20261008-rootkit-electrocution"></script>
+  <script src="src/cards/fragment-shop.js?v=1.2.0-reward-lifecycle"></script>
+  <script src="src/training-field.js?v=20261006-ten-phase-cycles"></script>
+  <script src="src/opening-audio.js?v=1.1.0-delayed-score"></script>
+  <script src="src/settings.js?v=20261008-reticles"></script>
+  <script src="src/rendering/projectile-vfx.js?v=20260926-combat-reading"></script>
+  <script src="src/rendering/player-foreground.js?v=1.3.1-kraken-transition"></script>
+  <script src="src/rendering/opening-sequence.js?v=3.6.0-cinematic-audio"></script>
+  <script src="src/combat/player-hitbox.js?v=20260926-combat-reading"></script>
+
+  <!-- Camadas finais: conteúdo infinito, dash e apresentação Glitch -->
+  <script src="src/combat/infinite-common-cards.js?v=1.1.0-special-safe"></script>
+  <script src="src/combat/player-dash.js?v=20261004-gamepad"></script>
+  <script src="src/cards/glitch-awakenings.js?v=20260928-class-balance"></script>
+  <script src="src/dev-build-sync.js?v=20261006-ten-phase-cycles"></script>
+  <script src="src/rendering/shogun-art-data.js?v=2.0.0"></script>
+  <script src="src/rendering/shogun-animation.js?v=2.0.0"></script>
+  <script src="src/combat/final-duel.js?v=20261006-ten-phase-cycles"></script>
+  <script src="src/combat/trojan-download.js?v=20261006-ten-phase-cycles"></script>
+  <script src="src/dialogue-system.js?v=1.0.0-cmd-portraits"></script>
+  <script src="src/rendering/final-duel-drama.js?v=1.0.0"></script>
+  <script src="src/combat/auto-fire.js?v=1.0.0-toggle"></script>
+  <script src="src/playtest-autopilot.js?v=1.5.0-contact-escape"></script>
+  <script src="src/rendering/duelist-packet-art.js?v=1.2.0-rootkit-materialization"></script>
+  <script src="src/rendering/process-assassin-art.js?v=1.3.0-rootkit-materialization"></script>
+  <script src="src/rendering/sentinel-spyware-art.js?v=20261007-rootkit-materialization"></script>
+  <script src="src/rendering/tank-bastion-art.js?v=1.2.0-materialization"></script>
+  <script src="src/rendering/sniper-lance-art.js?v=1.3.0-ground-registered"></script>
+  <script src="src/rendering/ddos-fan-art.js?v=1.0.0"></script>
+  <script src="src/rendering/deadlock-jammer-art.js?v=1.0.0"></script>
+  <script src="src/rendering/firewall-animation.js?v=1.0.0"></script>
+  <script src="src/rendering/ransomware-animation.js?v=1.0.0"></script>
+  <script src="src/combat/botnet-model.js?v=5"></script>
+  <script src="src/combat/botnet-collision.js?v=4"></script>
+  <script src="src/combat/botnet-perspective.js?v=2"></script>
+  <script src="src/rendering/botnet-phase-two.js?v=5"></script>
+  <script src="src/combat/botnet-battle.js?v=3.1.0-relentless-bosses"></script>
+  <script src="src/combat/trojan-board.js?v=1"></script>
+  <script src="src/combat/trojan-chess.js?v=20261004-gamepad"></script>
+  <script src="src/combat/trojan-battle.js?v=3.1.0-relentless-bosses"></script>
+  <script src="src/rendering/trojan-vfx.js?v=1"></script>
+  <script src="src/rendering/trojan-art.js?v=2-attack-motion"></script>
+  <script src="src/glitch-presentation.js?v=1.0.0-card-crt"></script>
+  <script src="src/rendering/trojan-drama.js?v=2-cinematic-freeze"></script>
+  <script src="src/rendering/pantheon-vfx.js?v=20261009-hydra-v3"></script>
+  <script src="src/combat/overload-model.js?v=5"></script>
+  <script src="src/combat/overload-battle.js?v=3.1.0-relentless-bosses"></script>
+  <script src="src/rendering/overload-frames.js?v=3"></script>
+  <script src="src/rendering/overload-vfx.js?v=1"></script>
+  <script src="src/rendering/overload-art.js?v=5"></script>
+  <script src="src/combat/angel-sword-model.js?v=4-fluid-cuts"></script>
+  <script src="src/combat/angel-guard-model.js?v=2"></script>
+  <script src="src/combat/angel-guard-battle.js?v=3.1.0-relentless-bosses"></script>
+  <script src="src/rendering/angel-animation.js?v=1"></script>
+  <script src="src/rendering/angel-guard-art.js?v=4-fluid-cuts"></script>
+  <script src="src/combat/angel-sovereign-model.js?v=1"></script>
+  <script src="src/combat/angel-sovereign-battle.js?v=3.1.0-relentless-bosses"></script>
+  <script src="src/rendering/angel-sovereign-art.js?v=1"></script>
+  <script src="src/combat/angel-feral-model.js?v=1"></script>
+  <script src="src/combat/angel-feral-battle.js?v=3.1.0-relentless-bosses"></script>
+  <script src="src/rendering/angel-feral-art.js?v=1"></script>
+  <script src="src/combat/angel-judgment-transition.js?v=1"></script>
+  <script src="src/rendering/angel-judgment-art.js?v=1"></script>
+  <script src="src/combat/angel-feral-finale.js?v=5-pact"></script>
+  <script src="src/rendering/angel-finale-art.js?v=4-piercing"></script>
+  <script src="src/angel-scene-audio-data.js?v=4-pact"></script>
+  <script src="src/angel-scene-audio.js?v=4-pact"></script>
+  <script src="src/combat/angel-battle-audio.js?v=1"></script>
+  <script src="src/combat/angel-pact.js?v=2-balance"></script>
+  <script src="src/combat/angel-relic.js?v=2-balance"></script>
+  <script src="src/rendering/angel-pact-art.js?v=1"></script>
+  <script src="src/combat/kraken-model.js?v=20260925-pressure"></script>
+  <script src="src/combat/kraken-colossus-model.js?v=20260925-pressure"></script>
+  <script src="src/combat/kraken-battle.js?v=20260925-pressure"></script>
+  <script src="src/combat/kraken-colossus.js?v=20261004-gamepad"></script>
+  <script src="src/rendering/kraken-art.js?v=20260925-pressure"></script>
+  <script src="src/combat/boss-target-safety.js?v=1.0.0-companion-safe"></script>
+  <script src="src/save-transfer.js?v=1"></script>
+  <script src="src/gamepad.js?v=20261009-hydra-camera"></script>
+  <script src="src/combat/boss-resolve.js?v=20261009-hydra-v3"></script>
+  <script src="src/dev/kaykit-himiko-playtest.js?v=9"></script>
+</body>
+</html>
+
+
+
+
+

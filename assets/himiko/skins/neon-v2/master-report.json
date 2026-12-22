@@ -1,0 +1,20 @@
+{
+  "version": "neon-v2-master-1",
+  "output": "assets/himiko/skins/neon-v2/himiko_neon_v2_master_64x96.png",
+  "width": 64,
+  "height": 96,
+  "channels": 4,
+  "hasAlpha": true,
+  "alphaMin": 0,
+  "alphaMax": 254,
+  "visibleWidth": 45,
+  "visibleHeight": 78,
+  "pivotX": 32,
+  "groundY": 89,
+  "safetyMargin": {
+    "left": 9,
+    "right": 10,
+    "top": 11,
+    "bottom": 7
+  }
+}

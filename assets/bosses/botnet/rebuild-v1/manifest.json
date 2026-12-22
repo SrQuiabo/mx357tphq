@@ -1,0 +1,696 @@
+{
+  "cell": 512,
+  "states": [
+    "idle",
+    "move",
+    "attack",
+    "special",
+    "hurt",
+    "death"
+  ],
+  "frames": 6,
+  "anchor": [
+    128,
+    400
+  ],
+  "reports": {
+    "idle": {
+      "removed": 1042422,
+      "calibration": [
+        {
+          "frame": 0,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            86,
+            459
+          ],
+          "placement": [
+            70,
+            86,
+            369,
+            361
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 1,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            597,
+            450
+          ],
+          "placement": [
+            69,
+            93,
+            374,
+            362
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 2,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            1109,
+            450
+          ],
+          "placement": [
+            70,
+            92,
+            368,
+            363
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 3,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            86,
+            960
+          ],
+          "placement": [
+            70,
+            86,
+            369,
+            362
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 4,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            597,
+            960
+          ],
+          "placement": [
+            73,
+            86,
+            367,
+            364
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 5,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            1109,
+            960
+          ],
+          "placement": [
+            71,
+            85,
+            368,
+            363
+          ],
+          "scale": 0.78
+        }
+      ]
+    },
+    "move": {
+      "removed": 1150206,
+      "calibration": [
+        {
+          "frame": 0,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            84,
+            430
+          ],
+          "placement": [
+            72,
+            99,
+            379,
+            350
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 1,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            596,
+            430
+          ],
+          "placement": [
+            72,
+            102,
+            373,
+            347
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 2,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            1108,
+            430
+          ],
+          "placement": [
+            72,
+            103,
+            353,
+            346
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 3,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            84,
+            946
+          ],
+          "placement": [
+            72,
+            93,
+            374,
+            353
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 4,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            596,
+            946
+          ],
+          "placement": [
+            72,
+            92,
+            367,
+            354
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 5,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            1108,
+            946
+          ],
+          "placement": [
+            72,
+            93,
+            367,
+            354
+          ],
+          "scale": 0.78
+        }
+      ]
+    },
+    "attack": {
+      "removed": 1126757,
+      "calibration": [
+        {
+          "frame": 0,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            126,
+            464
+          ],
+          "placement": [
+            73,
+            118,
+            339,
+            330
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 1,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            595,
+            467
+          ],
+          "placement": [
+            74,
+            113,
+            363,
+            332
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 2,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            1107,
+            467
+          ],
+          "placement": [
+            72,
+            116,
+            367,
+            329
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 3,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            108,
+            940
+          ],
+          "placement": [
+            77,
+            125,
+            341,
+            316
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 4,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            593,
+            949
+          ],
+          "placement": [
+            83,
+            118,
+            339,
+            325
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 5,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            1105,
+            950
+          ],
+          "placement": [
+            85,
+            118,
+            336,
+            325
+          ],
+          "scale": 0.78
+        }
+      ]
+    },
+    "special": {
+      "removed": 1101916,
+      "calibration": [
+        {
+          "frame": 0,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            91,
+            464
+          ],
+          "placement": [
+            75,
+            93,
+            362,
+            354
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 1,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            603,
+            464
+          ],
+          "placement": [
+            73,
+            90,
+            351,
+            357
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 2,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            1094,
+            464
+          ],
+          "placement": [
+            75,
+            93,
+            360,
+            354
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 3,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            100,
+            951
+          ],
+          "placement": [
+            77,
+            108,
+            344,
+            336
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 4,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            613,
+            963
+          ],
+          "placement": [
+            73,
+            101,
+            375,
+            336
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 5,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            1099,
+            963
+          ],
+          "placement": [
+            70,
+            93,
+            352,
+            345
+          ],
+          "scale": 0.78
+        }
+      ]
+    },
+    "hurt": {
+      "removed": 1077843,
+      "calibration": [
+        {
+          "frame": 0,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            111,
+            453
+          ],
+          "placement": [
+            70,
+            99,
+            360,
+            350
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 1,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            591,
+            453
+          ],
+          "placement": [
+            92,
+            109,
+            347,
+            333
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 2,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            1099,
+            453
+          ],
+          "placement": [
+            77,
+            108,
+            353,
+            335
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 3,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            103,
+            944
+          ],
+          "placement": [
+            87,
+            98,
+            349,
+            342
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 4,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            592,
+            944
+          ],
+          "placement": [
+            91,
+            106,
+            374,
+            340
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 5,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            1085,
+            944
+          ],
+          "placement": [
+            80,
+            109,
+            364,
+            343
+          ],
+          "scale": 0.78
+        }
+      ]
+    },
+    "death": {
+      "removed": 1034529,
+      "calibration": [
+        {
+          "frame": 0,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            81,
+            459
+          ],
+          "placement": [
+            72,
+            86,
+            385,
+            360
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 1,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            592,
+            465
+          ],
+          "placement": [
+            66,
+            82,
+            390,
+            363
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 2,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            1110,
+            461
+          ],
+          "placement": [
+            67,
+            88,
+            384,
+            361
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 3,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            100,
+            944
+          ],
+          "placement": [
+            69,
+            111,
+            356,
+            330
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 4,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            599,
+            944
+          ],
+          "placement": [
+            60,
+            116,
+            399,
+            323
+          ],
+          "scale": 0.78
+        },
+        {
+          "frame": 5,
+          "anchor": [
+            128,
+            400
+          ],
+          "sourceEye": [
+            1111,
+            944
+          ],
+          "placement": [
+            60,
+            108,
+            371,
+            331
+          ],
+          "scale": 0.78
+        }
+      ]
+    }
+  }
+}

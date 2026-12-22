@@ -1,0 +1,17 @@
+/* Estados curtos: dão peso às falas sem esconder a arena ou alongar a pausa. */
+.cmd-status { display:block; margin:-4px 6px 7px; color:#a1d5b8; font:var(--hm-small,13px)/1.5 system-ui,sans-serif; letter-spacing:.3px; }
+.cmd-dialogue.is-alert,.cmd-dialogue.is-urgent { animation:cmd-alert .32s steps(2,end) both; }
+.cmd-dialogue.is-glitch { animation:cmd-glitch .28s steps(2,end) both; }
+.cmd-dialogue.is-rage,.cmd-dialogue.is-impact,.cmd-dialogue.is-threat { animation:cmd-impact .36s cubic-bezier(.2,.75,.3,1) both; }
+.cmd-dialogue.is-hurt .cmd-portrait { filter:saturate(.78) brightness(.9); }
+.cmd-dialogue.is-relief,.cmd-dialogue.is-warm,.cmd-dialogue.is-resolve { box-shadow:0 0 0 3px #071a14,0 0 28px #72ffd06b,inset 0 0 30px #36da9024; }
+.cmd-dialogue.is-glitch .cmd-line,.cmd-dialogue.is-glitch .cmd-title { animation:cmd-text-glitch .36s steps(2,end) both; }
+.cmd-dialogue.is-glitch::after { content:''; position:absolute; inset:0; pointer-events:none; background:linear-gradient(90deg,transparent 0 16%,#43eeff33 17% 25%,transparent 26% 68%,#ff4ca944 69% 76%,transparent 77%); mix-blend-mode:screen; animation:cmd-scan .4s steps(3,end) both; }
+.cmd-dialogue.is-rage .cmd-status,.cmd-dialogue.is-impact .cmd-status,.cmd-dialogue.is-threat .cmd-status { color:#ff9cac; }
+.cmd-dialogue.is-alert .cmd-status,.cmd-dialogue.is-urgent .cmd-status { color:#ffe38b; }
+
+@keyframes cmd-alert { 0%{filter:brightness(1.85);transform:translateX(-4px)}55%{transform:translateX(4px)}100%{filter:brightness(1);transform:translateX(0)} }
+@keyframes cmd-impact { 0%{transform:translateY(16px) scale(.985);filter:brightness(1.8)}55%{transform:translateY(-3px) scale(1.006)}100%{transform:translateY(0) scale(1);filter:brightness(1)} }
+@keyframes cmd-glitch { 0%{transform:translate(8px,-2px);filter:hue-rotate(30deg)}35%{transform:translate(-7px,2px)}65%{transform:translate(4px,-1px);filter:hue-rotate(-20deg)}100%{transform:translate(0);filter:none} }
+@keyframes cmd-text-glitch { 0%,100%{text-shadow:1px 0 #54edff,-1px 0 #ff4bb5}45%{text-shadow:-3px 0 #54edff,3px 0 #ff4bb5} }
+@keyframes cmd-scan { 0%{clip-path:inset(0 0 86% 0)}100%{clip-path:inset(77% 0 0 0)} }

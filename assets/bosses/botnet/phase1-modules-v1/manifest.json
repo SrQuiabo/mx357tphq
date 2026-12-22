@@ -1,0 +1,67 @@
+{
+  "scale": 0.35,
+  "parts": {
+    "head": {
+      "width": 90,
+      "height": 191,
+      "source": [
+        206,
+        38,
+        258,
+        547
+      ],
+      "anchor": [
+        45,
+        95.5
+      ]
+    },
+    "body": {
+      "width": 88,
+      "height": 181,
+      "source": [
+        770,
+        65,
+        250,
+        517
+      ],
+      "anchor": [
+        44,
+        90.5
+      ]
+    },
+    "launcher": {
+      "width": 133,
+      "height": 180,
+      "source": [
+        143,
+        665,
+        381,
+        515
+      ],
+      "anchor": [
+        66.5,
+        90
+      ]
+    },
+    "tail": {
+      "width": 65,
+      "height": 180,
+      "source": [
+        803,
+        670,
+        185,
+        513
+      ],
+      "anchor": [
+        32.5,
+        90
+      ]
+    }
+  },
+  "directions": [
+    "up",
+    "right",
+    "down",
+    "left"
+  ]
+}

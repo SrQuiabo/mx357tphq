@@ -1,0 +1,368 @@
+/*
+  HIMIKO — direção de arte "NEON FAMILIAR / OCCULT OS"
+  Camada final de apresentação: preserva o jogo e unifica cenário, HUD e menus.
+*/
+:root {
+  --hm-void: #020107;
+  --hm-ink: #070611;
+  --hm-panel: #0d0a18;
+  --hm-panel-2: #151027;
+  --hm-violet: #a55cff;
+  --hm-violet-deep: #5525a8;
+  --hm-blue: #176cff;
+  --hm-cyan: #62e5ff;
+  --hm-pink: #ff5ebc;
+  --hm-gold: #ffd878;
+  --hm-text: #f7f3ff;
+  --hm-muted: #b8abc9;
+  --hm-line: #5e477c;
+  --hm-shadow: #010104d9;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 50% -12%, #302052 0%, #0b0715 36%, #020105 78%),
+    #020105;
+}
+
+#wrap {
+  overflow: hidden;
+  border: 1px solid #8b60bc;
+  background: var(--hm-void);
+  box-shadow:
+    0 0 0 5px #090612,
+    0 0 0 6px #3c2658,
+    0 22px 70px #000,
+    0 0 46px #6a37bf55;
+}
+
+#wrap::before,
+#wrap::after {
+  content: '';
+  position: absolute;
+  z-index: 7;
+  pointer-events: none;
+}
+
+#wrap::before {
+  inset: 5px;
+  border: 1px solid #6de8ff26;
+  clip-path: polygon(0 0, 16% 0, 16% 1px, 84% 1px, 84% 0, 100% 0, 100% 100%, 84% 100%, 84% calc(100% - 1px), 16% calc(100% - 1px), 16% 100%, 0 100%);
+}
+
+#wrap::after {
+  inset: 0;
+  background:
+    linear-gradient(135deg, #72e6ff 0 8px, transparent 8px) 8px 8px / 22px 22px no-repeat,
+    linear-gradient(315deg, #b85dff 0 8px, transparent 8px) calc(100% - 8px) calc(100% - 8px) / 22px 22px no-repeat;
+  opacity: .78;
+}
+
+/* HUD — dois núcleos compactos, deixando o cenário respirar. */
+.hud {
+  inset: 10px 12px auto;
+  z-index: 4;
+  align-items: flex-start;
+  gap: 24px;
+  font: 600 var(--hm-hud, 14px)/1.4 system-ui, sans-serif;
+  text-shadow: 0 1px 2px #000;
+}
+
+.hud > div {
+  min-width: 0;
+  padding: calc(9px * var(--hm-ui-scale, 1)) calc(12px * var(--hm-ui-scale, 1));
+  border-left: 2px solid var(--hm-cyan);
+  background:
+    linear-gradient(90deg, #070612f2 0%, #0c081bdc 74%, #0c081b35 100%);
+  box-shadow: inset 0 1px #b8f6ff24, 0 8px 20px #0008;
+  clip-path: polygon(0 0, calc(100% - 15px) 0, 100% 15px, 100% 100%, 9px 100%, 0 calc(100% - 9px));
+}
+
+.hud > .hud-vitals {
+  display: grid;
+  grid-template-columns: minmax(80px, 1fr) auto;
+  align-items: center;
+  gap: 5px 10px;
+  width: min(42%, calc(290px * var(--hm-type-scale, 1)));
+}
+.hud-name { grid-column: 1 / -1; display: flex; justify-content: space-between; gap: 12px; }
+.hud-vitals > span { white-space: nowrap; }
+.hud-vitals .bar { width: 100%; }
+
+.hud > .right {
+  min-width: 0;
+  width: min(48%, calc(430px * var(--hm-type-scale, 1)));
+  overflow-wrap: anywhere;
+  border-left: 0;
+  border-right: 2px solid var(--hm-violet);
+  background: linear-gradient(270deg, #070612f2 0%, #0c081bdc 76%, #0c081b35 100%);
+  clip-path: polygon(15px 0, 100% 0, 100% calc(100% - 9px), calc(100% - 9px) 100%, 0 100%, 0 15px);
+}
+
+#phase { color: var(--hm-cyan); }
+#objective { color: #fff; letter-spacing: .6px; }
+#enemy { color: #ffc7ee; }
+#resources { color: #bdefff; }
+#stats { font-size: var(--hm-small, 13px); color: #cdc8db; }
+
+/* The colossal Hydra uses the upper edge; keep its raised skulls visible. */
+.hud.hydra-hud { bottom: 64px; }
+.hud.hydra-hud > .hud-vitals { position: absolute; left: 0; bottom: 0; }
+.hud.hydra-hud > .right { position: absolute; right: 0; bottom: 0; }
+
+.bar {
+  width: 205px;
+  height: calc(9px * var(--hm-ui-scale, 1));
+  margin: 3px 0 2px;
+  overflow: hidden;
+  border: 0;
+  background: #020207;
+  box-shadow: inset 0 0 0 1px #6b4f78, 0 0 0 1px #000;
+}
+
+.fill {
+  background: linear-gradient(90deg, #d62c80, #ff73c5 72%, #ffd5ee);
+  box-shadow: 0 0 9px #ff4ca8;
+}
+
+.mana {
+  background: linear-gradient(90deg, #196dff, #5cdfff 72%, #d6fbff);
+  box-shadow: 0 0 9px #39cfff;
+}
+
+.key,
+.hint {
+  color: #ddd2eb;
+  text-shadow: 1px 2px #000;
+}
+
+.key {
+  left: 13px;
+  bottom: 14px;
+  max-width: 66%;
+  padding: 6px 9px;
+  border-left: 2px solid #7651a8;
+  background: linear-gradient(90deg, #06050cd9, #08061288, transparent);
+}
+
+.hint {
+  bottom: 7px;
+  opacity: .76;
+}
+
+.inventory { right: 13px; bottom: 15px; gap: 5px; }
+.inv-title { color: #8ceaff; letter-spacing: .7px; }
+.inv {
+  width: 28px;
+  height: 35px;
+  border: 0;
+  color: #d8f9ff;
+  background: linear-gradient(145deg, #17102b, #070711);
+  box-shadow: inset 0 0 0 1px #7452a5, 2px 3px #020205;
+  clip-path: polygon(0 0, calc(100% - 6px) 0, 100% 6px, 100% 100%, 6px 100%, 0 calc(100% - 6px));
+}
+.inv b { background: #6f39a9; color: #fff; box-shadow: 1px 1px #14081f; }
+.tip {
+  width: 245px;
+  padding: 12px;
+  border: 1px solid #9c72d1;
+  background: linear-gradient(145deg, #171027f5, #06050cf5);
+  box-shadow: 0 12px 35px #000, inset 0 1px #7eeeff33;
+  font-size: 7px;
+}
+
+/* Telas e painéis — ritual arcano, não janela de debug. */
+.screen {
+  background:
+    radial-gradient(circle at 50% 46%, #25133a99, transparent 42%),
+    linear-gradient(#030208e8, #05030bee);
+  backdrop-filter: blur(2px) saturate(.78);
+}
+
+.panel {
+  position: relative;
+  border: 0;
+  background:
+    radial-gradient(circle at 88% 8%, #194d7140, transparent 29%),
+    radial-gradient(circle at 8% 92%, #63228c30, transparent 31%),
+    linear-gradient(145deg, #161023f5, #07060df7 64%);
+  box-shadow:
+    inset 0 0 0 1px #70508d,
+    inset 0 0 0 5px #0a0711,
+    inset 0 0 0 6px #4f3968,
+    0 22px 58px #000c,
+    0 0 30px #824dcc45;
+  clip-path: polygon(0 18px, 18px 0, calc(100% - 48px) 0, calc(100% - 36px) 12px, 100% 12px, 100% calc(100% - 18px), calc(100% - 18px) 100%, 48px 100%, 36px calc(100% - 12px), 0 calc(100% - 12px));
+}
+
+.panel::before {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  pointer-events: none;
+  border-top: 1px solid #76e8ff4d;
+  border-bottom: 1px solid #c364ff3b;
+}
+
+.logo {
+  color: #d9c6ff;
+  letter-spacing: 1px;
+  text-shadow: 3px 3px #432177, 0 0 14px #426fff, 0 0 28px #a34dff66;
+}
+
+.sub { color: #8ddfff; }
+
+.btn {
+  position: relative;
+  min-height: 38px;
+  border: 0;
+  color: #f8f5ff;
+  background:
+    linear-gradient(180deg, #465cff 0 3px, transparent 3px),
+    linear-gradient(135deg, #7140cb, #283eb4 62%, #146489);
+  box-shadow: inset 0 0 0 1px #b9eaff88, 4px 5px #160b2a, 0 0 16px #465eff3d;
+  clip-path: polygon(0 0, calc(100% - 9px) 0, 100% 9px, 100% 100%, 9px 100%, 0 calc(100% - 9px));
+  transition: transform .12s steps(2), filter .12s linear;
+}
+.btn:hover,
+.btn:focus-visible {
+  color: #fff;
+  background: linear-gradient(135deg, #a75dff, #3159dd 62%, #1aa0b9);
+  filter: brightness(1.16);
+  transform: translate(-1px, -2px);
+  outline: 0;
+}
+
+.audio-toggle,
+.fullscreen-toggle {
+  left: 13px;
+  border: 0;
+  color: #c6f8ff;
+  background: #080712e6;
+  box-shadow: inset 0 0 0 1px #4ca6c5, 3px 3px #020205;
+  clip-path: polygon(0 0, calc(100% - 6px) 0, 100% 6px, 100% 100%, 0 100%);
+}
+
+/* Menu principal — uma capa de jogo, com hierarquia e foco na personagem. */
+.main-menu-panel {
+  border: 0;
+  background:
+    linear-gradient(90deg, #0a0714f2 0 56%, #100920e6 100%),
+    radial-gradient(circle at 82% 48%, #173a6944, transparent 35%);
+}
+
+.main-menu-header {
+  padding-bottom: 11px;
+  border-bottom: 1px solid #55416b;
+}
+
+.meta-chip {
+  border: 0;
+  background: #06050bcc;
+  box-shadow: inset 0 0 0 1px #504061;
+}
+
+.meta-nav {
+  gap: 2px;
+  border: 0;
+  border-bottom: 1px solid #4b385e;
+  background: #05040a99;
+}
+
+.meta-nav-btn {
+  min-height: 35px;
+  color: #9589a7;
+  transition: color .1s linear, background .1s linear;
+}
+
+.meta-nav-btn:hover,
+.meta-nav-btn.active {
+  border-bottom-color: var(--hm-cyan);
+  background: linear-gradient(180deg, #2c1d4633, #193f5f55);
+  color: #f7f4ff;
+  text-shadow: 0 0 8px #52dcff;
+}
+
+.title-hero,
+.loadout-summary,
+.meta-card {
+  border: 0;
+  background:
+    linear-gradient(145deg, #100b1cf2, #07060df2),
+    #08060e;
+  box-shadow: inset 0 0 0 1px #4f3b65, 5px 6px #030206;
+  clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));
+}
+
+.title-hero { border-left: 3px solid var(--hm-violet); }
+.loadout-summary { border-right: 3px solid var(--hm-cyan); }
+.title-hero .reward { color: #d9d2e4; font-size: 8px; line-height: 1.8; }
+.menu-footnote, .menu-hint { color: #a89db7; }
+.skin-preview { background: radial-gradient(circle at 50% 73%, #16497866, transparent 35%), #05040a; }
+
+.meta-card h2 { color: #e8dcff; }
+.meta-card p, .meta-card small { color: #c5bbd1; font-size: 7px; }
+.meta-card.equipped { box-shadow: inset 0 0 0 1px var(--hm-gold), 0 0 18px #ffd8782b; }
+
+/* Cartas — fragmentos arcanos com leitura maior e raridade inequívoca. */
+.card-offer-panel {
+  background:
+    radial-gradient(circle at 50% -10%, #4e22704d, transparent 43%),
+    linear-gradient(145deg, #100b1cf5, #05040af7 72%);
+}
+.card-offer-panel::before { opacity: .08; background-size: 44px 44px; }
+.card-offer-kicker { color: var(--hm-cyan); }
+.card-offer-head h1 { color: #fff; font-size: 16px; }
+.card-offer-status { color: #c9bed5; font-size: 7px; }
+
+.himiko-card {
+  border-radius: 0;
+  background:
+    radial-gradient(circle at 50% 29%, color-mix(in srgb, var(--card-color) 19%, transparent), transparent 30%),
+    linear-gradient(180deg, #171022, #07060e 62%, #040308);
+  box-shadow:
+    inset 0 0 0 1px color-mix(in srgb, var(--card-color) 88%, #fff 8%),
+    inset 0 0 0 5px #08060e,
+    inset 0 0 0 6px color-mix(in srgb, var(--card-color) 38%, #21172c),
+    6px 8px #020104;
+}
+.himiko-card::before { opacity: .16; }
+.himiko-card::after { opacity: .42; }
+.card-emblem {
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in srgb, var(--card-color) 26%, #101120), #06050c 68%);
+  box-shadow: inset 0 0 0 1px var(--card-color), 0 0 18px color-mix(in srgb, var(--card-color) 25%, transparent);
+}
+.card-emblem::before { border-radius: 10px; }
+.himiko-card h2 { min-height: 38px; font-size: 12px; line-height: 1.45; }
+.himiko-card .card-primary { min-height: 74px; color: #f1edf5 !important; font-size: 9px; line-height: 1.65; }
+.himiko-card .card-primary strong { font-size: 7px; }
+.card-aspect { color: #ded5e8; font-size: 8px; }
+.card-tag { font-size: 6px; }
+
+.himiko-card.card-special,
+.himiko-card.special,
+.himiko-card.secret {
+  --card-color: var(--hm-gold) !important;
+  background:
+    radial-gradient(circle at 50% 27%, #ffd87832, transparent 31%),
+    linear-gradient(180deg, #241a0f, #0b0806 67%, #050403);
+  box-shadow: inset 0 0 0 1px #ffe7a6, inset 0 0 0 5px #0d0904, inset 0 0 0 6px #9f712c, 6px 8px #020104, 0 0 20px #ffd87830;
+}
+
+@media (max-width: 760px) {
+  .hud { inset: 6px 7px auto; font-size: 5px; }
+  .hud > div { min-width: 170px; padding: 6px 8px; }
+  .hud > .right { min-width: 230px; }
+  .bar { width: 145px; height: 6px; }
+  .title-hero .reward { font-size: 7px; }
+  .himiko-card h2 { font-size: 9px; }
+  .himiko-card .card-primary { font-size: 7px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn, .himiko-card { transition: none; }
+  .himiko-card:hover .card-emblem::after { animation: none; }
+}

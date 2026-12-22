@@ -1,0 +1,20 @@
+{
+  "cell": 256,
+  "frames": 6,
+  "bodyLength": 181,
+  "scale": 0.3917748917748918,
+  "states": {
+    "intact": 0,
+    "damaged": 1,
+    "destruction": [
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "head": "../head-jaw-v1/atlas.png",
+  "headDrawScale": 0.4658536585365854,
+  "tail": "../phase1-modules-v1/tail-up.png",
+  "note": "Fixed scale through destruction; same phase1 nominal length. Art kit only, no gameplay integration."
+}

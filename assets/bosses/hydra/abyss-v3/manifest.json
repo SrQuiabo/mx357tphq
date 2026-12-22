@@ -1,0 +1,135 @@
+{
+  "version": 3,
+  "cell": 256,
+  "frames": 8,
+  "alpha": true,
+  "parts": {
+    "idle": {
+      "frame": 0,
+      "width": 180,
+      "height": 193,
+      "pivot": [
+        128,
+        128
+      ],
+      "bounds": [
+        38,
+        25,
+        180,
+        193
+      ]
+    },
+    "fire": {
+      "frame": 1,
+      "width": 180,
+      "height": 207,
+      "pivot": [
+        128,
+        128
+      ],
+      "bounds": [
+        38,
+        11,
+        180,
+        207
+      ]
+    },
+    "fallen": {
+      "frame": 2,
+      "width": 180,
+      "height": 146,
+      "pivot": [
+        128,
+        128
+      ],
+      "bounds": [
+        38,
+        72,
+        180,
+        146
+      ]
+    },
+    "dead": {
+      "frame": 3,
+      "width": 180,
+      "height": 159,
+      "pivot": [
+        128,
+        128
+      ],
+      "bounds": [
+        38,
+        59,
+        180,
+        159
+      ]
+    },
+    "neck": {
+      "frame": 4,
+      "width": 196,
+      "height": 189,
+      "pivot": [
+        128,
+        128
+      ],
+      "bounds": [
+        30,
+        33,
+        196,
+        189
+      ]
+    },
+    "fireball": {
+      "frame": 5,
+      "width": 220,
+      "height": 173,
+      "pivot": [
+        128,
+        128
+      ],
+      "bounds": [
+        18,
+        41,
+        220,
+        173
+      ]
+    },
+    "paw": {
+      "frame": 6,
+      "width": 220,
+      "height": 194,
+      "pivot": [
+        128,
+        128
+      ],
+      "bounds": [
+        18,
+        31,
+        220,
+        194
+      ]
+    },
+    "pawRight": {
+      "frame": 7,
+      "width": 220,
+      "height": 193,
+      "pivot": [
+        128,
+        128
+      ],
+      "bounds": [
+        18,
+        31,
+        220,
+        193
+      ]
+    }
+  },
+  "maximumHeads": 5,
+  "neck": {
+    "segments": 12,
+    "scale": 0.9,
+    "rotation": 0
+  },
+  "composition": "complete skulls, separate round neck plates, hands only; roots hidden below room"
+}
