@@ -72,8 +72,16 @@
   x.globalAlpha=1;x.fillStyle='#d24dff';x.beginPath();x.moveTo(-size*2.2,0);x.lineTo(-size*.22,-size*.36);x.lineTo(size*.35,0);x.lineTo(-size*.22,size*.36);x.closePath();x.fill();
   x.fillStyle='#f6c7ff';x.beginPath();x.arc(0,0,size*.48*pulse,0,Math.PI*2);x.fill();x.fillStyle='#fff';x.beginPath();x.arc(size*.09,0,size*.27*pulse,0,Math.PI*2);x.fill();x.restore();
   // The atlas frame is the authored Ending Tau-inspired flame; draw it over
-  // the guaranteed fallback glow when available.
+  // the guaranteed fallback glow when available. Keep a crisp tracer above
+  // the sprite as well: the Hydra is often rendered at a large camera zoom,
+  // where its dark violet body can swallow the original flame contrast.
   sprite(5,b.x,b.y,size*1.18,1,angle);
+  x.save();x.translate(b.x,b.y);x.rotate(angle);x.globalCompositeOperation='lighter';
+  const glow=x.createRadialGradient(0,0,0,0,0,size*.92);glow.addColorStop(0,'rgba(255,255,255,.9)');glow.addColorStop(.2,'rgba(247,188,255,.72)');glow.addColorStop(1,'rgba(176,55,255,0)');
+  x.fillStyle=glow;x.beginPath();x.arc(0,0,size*.92,0,Math.PI*2);x.fill();
+  x.globalCompositeOperation='source-over';x.lineCap='round';x.lineWidth=Math.max(2,size*.2);x.strokeStyle='#31104f';x.beginPath();x.moveTo(-size*2.7,0);x.lineTo(-size*.18,0);x.stroke();
+  x.lineWidth=Math.max(1.5,size*.09);x.strokeStyle='#fff0ff';x.beginPath();x.moveTo(-size*2.45,0);x.lineTo(size*.12,0);x.stroke();
+  x.restore();
   return true;
  }
  const oldDetailed=drawDetailedVirus;drawDetailedVirus=function(e){return handles(e)?draw(e):oldDetailed(e)};
